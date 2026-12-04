@@ -3,7 +3,7 @@
 The **slug** is the only ID. It is also the file/folder name.
 
 ```
-slug    := segment | segment "/" segment      # second form only for add-ons: <parent>/<leaf>
+slug    := segment | segment "/" segment      # second form only for add-ons and outfits: <parent>/<leaf>
 segment := [a-z0-9]+ ( "-" [a-z0-9]+ )*
 ```
 
@@ -12,7 +12,8 @@ segment := [a-z0-9]+ ( "-" [a-z0-9]+ )*
   Implementation: `scripts/lib/slug.py`.
 - A slug is **frozen** once created. Renames change `name`, not the slug or the file.
 - Slugs are unique per type (killer perks, survivor perks, power add-ons, item add-ons are separate types).
-- Add-on identity includes its parent: `the-nurse/pocket-watch` != `the-dark-lord/pocket-watch`.
+- Add-on identity includes its parent: `the-nurse/pocket-watch` != `the-dark-lord/pocket-watch`. Same for outfits
+  (`<character>/<leaf>`).
 
 ## Where things live
 
@@ -28,6 +29,7 @@ segment := [a-z0-9]+ ( "-" [a-z0-9]+ )*
 | survivor | `survivors.json` | `images/survivors/portrait/<slug>.webp` |
 | offering | `offerings.json` | `images/offerings/<slug>.webp` |
 | map (optional icon) | `maps.json` | `images/maps/<slug>.webp` |
+| outfit `<character>/<leaf>` | `outfits-killer.json` / `outfits-survivor.json` | none |
 | realm (optional artwork) | `realms.json` | `images/realms/<slug>.webp` |
 | empty-slot UI art | none (generic UI art, not a record) | `images/ui/empty-slot/<slot>.webp`, slot = `perk`\|`item`\|`addon`\|`offering`; fixed allow-list in `validate.py` |
 
@@ -40,6 +42,25 @@ without spaces (`DS`, `CoH`); everything else (`Pebble`) is an `aliases` entry. 
 as an alias: they already resolve. `validate.py` checks perk alias files: keys must be slugs of the matching perks file, entries must be
 non-empty strings, and no alias may collide (case/space/punctuation-insensitive: lowercase, strip `[\s\-_'.&"]`) with another perk's
 name, `renamed_from.name` or alias on the same side (killer and survivor perks are resolved separately).
+
+## Outfits
+Full cosmetic outfits (sets), one record per named set, in `outfits-killer.json` / `outfits-survivor.json`:
+```json
+"dwight-fairfield/eren-s-uniform": {
+  "survivor": "dwight-fairfield", "name": "Eren's Uniform", "collection": "Attack on Titan Collection",
+  "rarity": "very-rare", "pieces": {"head": "Vengeful Son", "legs": "Avenger's Pants", "torso": "Scout Pullover"}
+}
+```
+- `killer` | `survivor` (required): parent slug, equal to the slug prefix. `name` (required): English set name.
+- `collection` (optional): store/event collection name, verbatim from the source (older ones are ALL CAPS).
+- `rarity` (optional): `common` `uncommon` `rare` `very-rare` `ultra-rare` `teachable` `legendary` `special-event`
+  `artifact` `limited` `ascended` `visceral`.
+- `pieces` (optional): `{slot: piece name}`, slot one of `head` `mask` `hair` `torso` `legs` `body` `weapon`
+  `upper-body` `arms` `hands`.
+- `variants` (optional, int >= 2): the set exists in that many recolors sharing one name (e.g. default "Dead-End Job");
+  piece names are then the shared base name without the colour suffix.
+- Loose pieces that belong to no set are not recorded. Curly quotes are normalised to `'`/`"`.
+- Source and coverage: `docs/outfit-sources.json`. Outfits have no images.
 
 ## Renamed perks
 When BHVR renames a perk, the record gets the new slug/`name` and keeps its old image file untouched:
