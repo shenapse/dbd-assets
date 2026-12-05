@@ -61,6 +61,11 @@ Full cosmetic outfits (sets), one record per named set, in `outfits-killer.json`
   piece names are then the shared base name without the colour suffix.
 - Loose pieces that belong to no set are not recorded. Curly quotes are normalised to `'`/`"`.
 - Source and coverage: `docs/outfit-sources.json`. Outfits have no images.
+- Japanese outfit names: `data/i18n/ja/outfits-killer.json` and `outfits-survivor.json`, using the same
+  slug-to-string format as other translations. `docs/outfit-ja-sources.json` records source URLs,
+  cosmetic ID matches, character-derived default labels, and untranslated slugs. Missing translations
+  are omitted; consumers should fall back to the canonical English name. Piece and collection names
+  are not translated by these files.
 
 ## Renamed perks
 When BHVR renames a perk, the record gets the new slug/`name` and keeps its old image file untouched:
