@@ -9,7 +9,7 @@ from lib.paths import ROOT
 
 E_ = lambda n: json.load(open(f"{ROOT}/data/entities/{n}.json", encoding="utf-8"))
 ent = {n: E_(n) for n in ("killers", "survivors", "perks-killer", "perks-survivor", "addons-power", "addons-item",
-                          "items", "offerings", "maps", "realms", "chapters")}
+                          "items", "offerings", "maps", "realms", "chapters", "outfits-killer", "outfits-survivor")}
 errors, warns = [], []
 
 # slug format + parent references
@@ -20,6 +20,27 @@ for k, v in ent["addons-power"].items():
     if k.split("/")[0] != v["killer"] or v["killer"] not in ent["killers"]: errors.append(f"addons-power: bad parent {k}")
 for k, v in ent["addons-item"].items():
     if k.split("/")[0] != v["item"] or v["item"] not in ent["items"]: errors.append(f"addons-item: bad parent {k}")
+
+# outfits: <character>/<leaf>, parent field matches prefix and exists; optional fields well-formed
+OUTFIT_RARITIES = {"common", "uncommon", "rare", "very-rare", "ultra-rare", "teachable", "legendary", "special-event",
+                   "artifact", "limited", "ascended", "visceral"}
+OUTFIT_SLOTS = {"head", "mask", "hair", "torso", "legs", "body", "weapon", "upper-body", "arms", "hands"}
+nonempty = lambda x: isinstance(x, str) and x.strip() == x and bool(x)
+for side, parents in (("killer", ent["killers"]), ("survivor", ent["survivors"])):
+    n = f"outfits-{side}"
+    for k, v in ent[n].items():
+        if "/" not in k or k.split("/")[0] != v.get(side) or v.get(side) not in parents: errors.append(f"{n}: bad parent {k}")
+        if not nonempty(v.get("name")): errors.append(f"{n}: {k}: missing/blank name")
+        extra = set(v) - {side, "name", "collection", "rarity", "pieces", "variants"}
+        if extra: errors.append(f"{n}: {k}: unknown fields {sorted(extra)}")
+        if "collection" in v and not nonempty(v["collection"]): errors.append(f"{n}: {k}: blank collection")
+        if "rarity" in v and v["rarity"] not in OUTFIT_RARITIES: errors.append(f"{n}: {k}: unknown rarity {v['rarity']!r}")
+        if "variants" in v and not (isinstance(v["variants"], int) and v["variants"] >= 2): errors.append(f"{n}: {k}: variants must be an int >= 2")
+        pcs = v.get("pieces", {})
+        if not isinstance(pcs, dict): errors.append(f"{n}: {k}: pieces must be an object"); continue
+        for slot, pn in pcs.items():
+            if slot not in OUTFIT_SLOTS: errors.append(f"{n}: {k}: unknown piece slot {slot!r}")
+            if not nonempty(pn): errors.append(f"{n}: {k}: blank piece name in slot {slot!r}")
 
 # i18n / aliases keys
 valid = dict(ent); valid["item-variants"] = {f"{t}/{v}": 1 for t, i in ent["items"].items() for v in i["variants"]}
