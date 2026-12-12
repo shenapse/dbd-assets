@@ -156,6 +156,9 @@
   "counterforce": {
     "name": "Counterforce"
   },
+  "cross-examination": {
+    "name": "Cross-Examination"
+  },
   "cut-loose": {
     "name": "Cut Loose"
   },
@@ -552,6 +555,9 @@
   },
   "wicked": {
     "name": "Wicked"
+  },
+  "wide-open-throttle": {
+    "name": "Wide Open Throttle"
   },
   "will-to-live": {
     "name": "Will to Live",
