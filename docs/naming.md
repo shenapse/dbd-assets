@@ -33,6 +33,11 @@ segment := [a-z0-9]+ ( "-" [a-z0-9]+ )*
 | realm (optional artwork) | `realms.json` | `images/realms/<slug>.webp` |
 | empty-slot UI art | none (generic UI art, not a record) | `images/ui/empty-slot/<slot>.webp`, slot = `perk`\|`item`\|`addon`\|`offering`; fixed allow-list in `validate.py` |
 
+Each map in `data/entities/maps.json` has a required `realm` field containing a slug from
+`data/entities/realms.json`. For example, both Coal Tower variants use `the-macmillan-estate`.
+The assignments follow the [realm and map list](https://deadbydaylight.wiki.gg/wiki/World)
+and the [10.3.0 patch notes for Hartshorne Mall](https://support.deadbydaylight.com/hc/en-us/articles/55705675383956-10-3-0-Patch-Notes).
+
 Map artwork import sources, dimensions, and SHA-256 checksums are recorded in `docs/map-image-sources.json`.
 
 Translations: `data/i18n/<lang>/<type>.json`, keyed by the same slugs (`item-variants` keyed `<item>/<variant>`).

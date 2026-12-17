@@ -1,148 +1,196 @@
 {
   "azarov-s-resting-place": {
-    "name": "Azarov's Resting Place"
+    "name": "Azarov's Resting Place",
+    "realm": "autohaven-wreckers"
   },
   "badham-preschool": {
-    "name": "Badham Preschool"
+    "name": "Badham Preschool",
+    "realm": "springwood"
   },
   "blood-lodge": {
-    "name": "Blood Lodge"
+    "name": "Blood Lodge",
+    "realm": "autohaven-wreckers"
   },
   "coal-tower-1": {
     "family": "coal-tower",
-    "name": "Coal Tower 1"
+    "name": "Coal Tower 1",
+    "realm": "the-macmillan-estate"
   },
   "coal-tower-2": {
     "family": "coal-tower",
-    "name": "Coal Tower 2"
+    "name": "Coal Tower 2",
+    "realm": "the-macmillan-estate"
   },
   "dead-dawg-saloon": {
-    "name": "Dead Dawg Saloon"
+    "name": "Dead Dawg Saloon",
+    "realm": "grave-of-glenvale"
   },
   "dead-sands": {
-    "name": "Dead Sands"
+    "name": "Dead Sands",
+    "realm": "forsaken-boneyard"
   },
   "disturbed-ward": {
-    "name": "Disturbed Ward"
+    "name": "Disturbed Ward",
+    "realm": "crotus-prenn-asylum"
   },
   "eyrie-of-crows": {
-    "name": "Eyrie of Crows"
+    "name": "Eyrie of Crows",
+    "realm": "forsaken-boneyard"
   },
   "fallen-refuge": {
-    "name": "Fallen Refuge"
+    "name": "Fallen Refuge",
+    "realm": "withered-isle"
   },
   "family-residence": {
-    "name": "Family Residence"
+    "name": "Family Residence",
+    "realm": "yamaoka-estate"
   },
   "father-campbell-s-chapel": {
-    "name": "Father Campbell's Chapel"
+    "name": "Father Campbell's Chapel",
+    "realm": "crotus-prenn-asylum"
   },
   "forgotten-ruins": {
-    "name": "Forgotten Ruins"
+    "name": "Forgotten Ruins",
+    "realm": "the-decimated-borgo"
   },
   "fractured-cowshed": {
-    "name": "Fractured Cowshed"
+    "name": "Fractured Cowshed",
+    "realm": "coldwind-farm"
   },
   "freddy-fazbear-s-pizza": {
-    "name": "Freddy Fazbear's Pizza"
+    "name": "Freddy Fazbear's Pizza",
+    "realm": "withered-isle"
   },
   "garden-of-joy": {
-    "name": "Garden of Joy"
+    "name": "Garden of Joy",
+    "realm": "withered-isle"
   },
   "gas-heaven": {
-    "name": "Gas Heaven"
+    "name": "Gas Heaven",
+    "realm": "autohaven-wreckers"
   },
   "greenville-square": {
-    "name": "Greenville Square"
+    "name": "Greenville Square",
+    "realm": "withered-isle"
   },
   "grim-pantry": {
-    "name": "Grim Pantry"
+    "name": "Grim Pantry",
+    "realm": "backwater-swamp"
   },
   "groaning-storehouse": {
-    "name": "Groaning Storehouse"
+    "name": "Groaning Storehouse",
+    "realm": "the-macmillan-estate"
   },
   "hartshorne-mall": {
-    "name": "Hartshorne Mall"
+    "name": "Hartshorne Mall",
+    "realm": "the-subdivisions"
   },
   "hawkins-national-laboratory": {
-    "name": "Hawkins National Laboratory"
+    "name": "Hawkins National Laboratory",
+    "realm": "hawkins-national-laboratory"
   },
   "ironworks-of-misery": {
-    "name": "Ironworks of Misery"
+    "name": "Ironworks of Misery",
+    "realm": "the-macmillan-estate"
   },
   "lampkin-lane": {
-    "name": "Lampkin Lane"
+    "name": "Lampkin Lane",
+    "realm": "haddonfield"
   },
   "midwich-elementary-school": {
-    "name": "Midwich Elementary School"
+    "name": "Midwich Elementary School",
+    "realm": "silent-hill"
   },
   "mother-s-dwelling": {
-    "name": "Mother's Dwelling"
+    "name": "Mother's Dwelling",
+    "realm": "red-forest"
   },
   "mount-ormond-resort": {
-    "name": "Mount Ormond Resort"
+    "name": "Mount Ormond Resort",
+    "realm": "ormond"
   },
   "nostromo-wreckage": {
-    "name": "Nostromo Wreckage"
+    "name": "Nostromo Wreckage",
+    "realm": "dvarka-deepwood"
   },
   "ormond-lake-mine": {
-    "name": "Ormond Lake Mine"
+    "name": "Ormond Lake Mine",
+    "realm": "ormond"
   },
   "raccoon-city-police-station": {
-    "name": "Raccoon City Police Station"
+    "name": "Raccoon City Police Station",
+    "realm": "raccoon-city"
   },
   "raccoon-city-police-station-east-wing": {
-    "name": "Raccoon City Police Station East Wing"
+    "name": "Raccoon City Police Station East Wing",
+    "realm": "raccoon-city"
   },
   "raccoon-city-police-station-west-wing": {
-    "name": "Raccoon City Police Station West Wing"
+    "name": "Raccoon City Police Station West Wing",
+    "realm": "raccoon-city"
   },
   "rancid-abattoir": {
-    "name": "Rancid Abattoir"
+    "name": "Rancid Abattoir",
+    "realm": "coldwind-farm"
   },
   "rotten-fields": {
-    "name": "Rotten Fields"
+    "name": "Rotten Fields",
+    "realm": "coldwind-farm"
   },
   "sanctum-of-wrath": {
-    "name": "Sanctum of Wrath"
+    "name": "Sanctum of Wrath",
+    "realm": "yamaoka-estate"
   },
   "shelter-woods": {
-    "name": "Shelter Woods"
+    "name": "Shelter Woods",
+    "realm": "the-macmillan-estate"
   },
   "suffocation-pit": {
-    "name": "Suffocation Pit"
+    "name": "Suffocation Pit",
+    "realm": "the-macmillan-estate"
   },
   "the-game": {
-    "name": "The Game"
+    "name": "The Game",
+    "realm": "gideon-meat-plant"
   },
   "the-pale-rose": {
-    "name": "The Pale Rose"
+    "name": "The Pale Rose",
+    "realm": "backwater-swamp"
   },
   "the-shattered-square": {
-    "name": "The Shattered Square"
+    "name": "The Shattered Square",
+    "realm": "the-decimated-borgo"
   },
   "the-temple-of-purgation": {
-    "name": "The Temple of Purgation"
+    "name": "The Temple of Purgation",
+    "realm": "red-forest"
   },
   "the-thompson-house": {
-    "name": "The Thompson House"
+    "name": "The Thompson House",
+    "realm": "coldwind-farm"
   },
   "toba-landing": {
-    "name": "Toba Landing"
+    "name": "Toba Landing",
+    "realm": "dvarka-deepwood"
   },
   "torment-creek": {
-    "name": "Torment Creek"
+    "name": "Torment Creek",
+    "realm": "coldwind-farm"
   },
   "treatment-theatre": {
-    "name": "Treatment Theatre"
+    "name": "Treatment Theatre",
+    "realm": "lery-s-memorial-institute"
   },
   "trickster-s-delusion": {
-    "name": "Trickster's Delusion"
+    "name": "Trickster's Delusion",
+    "realm": "sleepless-district"
   },
   "wrecker-s-yard": {
-    "name": "Wrecker's Yard"
+    "name": "Wrecker's Yard",
+    "realm": "autohaven-wreckers"
   },
   "wretched-shop": {
-    "name": "Wretched Shop"
+    "name": "Wretched Shop",
+    "realm": "autohaven-wreckers"
   }
 }

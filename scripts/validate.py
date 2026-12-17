@@ -16,6 +16,10 @@ errors, warns = [], []
 for n, d in ent.items():
     for k in d:
         if not SLUG_RE.match(k): errors.append(f"{n}: bad slug {k!r}")
+for k, v in ent["maps"].items():
+    realm = v.get("realm")
+    if not isinstance(realm, str) or realm not in ent["realms"]:
+        errors.append(f"maps: {k}: missing or unknown realm {realm!r}")
 for k, v in ent["addons-power"].items():
     if k.split("/")[0] != v["killer"] or v["killer"] not in ent["killers"]: errors.append(f"addons-power: bad parent {k}")
 for k, v in ent["addons-item"].items():
