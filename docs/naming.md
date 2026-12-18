@@ -19,7 +19,8 @@ segment := [a-z0-9]+ ( "-" [a-z0-9]+ )*
 
 | Record | Data | Image |
 |---|---|---|
-| killer | `data/entities/killers.json` | `images/killers/{portrait,lore}/<slug>.webp` |
+| killer portrait | `data/entities/killers.json` | `images/killers/portrait/<slug>.webp` |
+| killer icon (512×512) | (same killer slug) | `images/killers/icon/<slug>.webp` |
 | killer power | (same killer slug) | `images/powers/<killer>/icon.webp` |
 | power add-on `<killer>/<leaf>` | `data/entities/addons-power.json` | `images/powers/<killer>/addons/<leaf>.webp` |
 | item | `data/entities/items.json` (variants nested as a field) | none (items have no representative icon) |
@@ -32,6 +33,9 @@ segment := [a-z0-9]+ ( "-" [a-z0-9]+ )*
 | outfit `<character>/<leaf>` | `outfits-killer.json` / `outfits-survivor.json` | none |
 | realm (optional artwork) | `realms.json` | `images/realms/<slug>.webp` |
 | empty-slot UI art | none (generic UI art, not a record) | `images/ui/empty-slot/<slot>.webp`, slot = `perk`\|`item`\|`addon`\|`offering`; fixed allow-list in `validate.py` |
+
+Square killer icons use the same slugs as the tall portraits. See [killer icon sources](killer-icon-sources.json)
+for the source revisions, original filenames, and SHA-256 checksums.
 
 Each map in `data/entities/maps.json` has a required `realm` field containing a slug from
 `data/entities/realms.json`. For example, both Coal Tower variants use `the-macmillan-estate`.

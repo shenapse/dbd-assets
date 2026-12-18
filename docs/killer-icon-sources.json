@@ -1,0 +1,235 @@
+{
+  "retrieved_on": "2026-12-18",
+  "sources": {
+    "DBD-Balance-Checker": "https://github.com/Floliroy/DBD-Balance-Checker/tree/ebbd9119bb7b88f936394784f911cfb55affb247/public/iconography/portraits",
+    "Balanced-by-Daylight": "https://github.com/kylestarrtech/Balanced-by-Daylight/tree/ee11442efa7e5b12bf79cdc7ef0c9701cdaa944a/public/iconography/portraits"
+  },
+  "processing": "Original 512×512 WebP files renamed to killer slugs. Blank.webp is a placeholder and was excluded.",
+  "images": {
+    "the-animatronic": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Animatronic.webp",
+      "sha256": "78f465abec9d6b33beab375cab8770a228776952689ec6050b8c59a810a533f8"
+    },
+    "the-artist": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Artist.webp",
+      "sha256": "b2a745d0eea2e379f878a5535eaa45c0f70cbfd668697745491dc679fcd7624c"
+    },
+    "the-blight": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Blight.webp",
+      "sha256": "231256950887710bdfb0fe5c80c63cd49a53d895cab71d0e41cca4bc84843b20"
+    },
+    "the-cannibal": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Cannibal.webp",
+      "sha256": "895cdac1a1efb1ab2cf829e6f5a72265d4bf321914342627a09af648debe6b66"
+    },
+    "the-cenobite": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Cenobite.webp",
+      "sha256": "0d724ac99ee721f9ee2a6992b93e26fdeabc31c48fb7e649088caa748303c689"
+    },
+    "the-clown": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Clown.webp",
+      "sha256": "a1c487f0818018034758fcf1939f6904c4ce139b97446905a50c3b8f0013f646"
+    },
+    "the-dark-lord": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "DarkLord.webp",
+      "sha256": "70c2d28faa143b334a6ca91cbb181dd9b23c56398b65a7163a92004cc5e78e1c"
+    },
+    "the-deathslinger": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Deathslinger.webp",
+      "sha256": "727506d23db7f23297de604c9a9182b766f97c9d7596a8b4663bb9e809b8667f"
+    },
+    "the-demogorgon": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Demogorgon.webp",
+      "sha256": "02477c72267de37dce10745b5a8d29918481bc10410f594481f1365920dad880"
+    },
+    "the-doctor": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Doctor.webp",
+      "sha256": "d012adc9f9b208da478379ecce8ef75c0991a4baa524c39e2042d64af07a2f78"
+    },
+    "the-dredge": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Dredge.webp",
+      "sha256": "696a3251d0b6782d89a8e67f0a043ab4711567b32a4b1437e373d7134212ddea"
+    },
+    "the-executioner": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Executioner.webp",
+      "sha256": "f869f6e3600b1eca9b3401f64ae1627563032a45d1bc9c4b8349d139f4fd9f0c"
+    },
+    "the-first": {
+      "source": "Balanced-by-Daylight",
+      "source_file": "First.webp",
+      "sha256": "fbab732c4917960db73390f63f3a6186232c5bdc30af64bd98d4e24257e47fbf"
+    },
+    "the-ghost-face": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Ghostface.webp",
+      "sha256": "fb9dafc70d4c6d90e047e4ddfd18d1283e997fc4b0bad57667a83b38882c41b1"
+    },
+    "the-ghoul": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Ghoul.webp",
+      "sha256": "c2ebbe476af28c67a39cbeb74ee3fde70be6d335f755af272da2377297d907da"
+    },
+    "the-good-guy": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "GoodGuy.webp",
+      "sha256": "f0909b50e6b4188e7f5ac61e6b009a239910572e3f8db1d422f53a9b2662278d"
+    },
+    "the-hag": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Hag.webp",
+      "sha256": "3ad05752086eac57589d13b716bb45269a794c05f9cb4b97d1f71ef84a110837"
+    },
+    "the-hillbilly": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Hillbilly.webp",
+      "sha256": "e2ab600d4868f501f89c9ebb601927e866c9f4834b58dd541520c17a19e4ac56"
+    },
+    "the-houndmaster": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Houndmaster.webp",
+      "sha256": "b72c30acaf1641bac42a2d5c105892d96bfdefb10c5d6ea2292a6197f2e8ca8c"
+    },
+    "the-huntress": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Huntress.webp",
+      "sha256": "7357157f3daf3d4a40b625d85ce6cfe6b1409dfe5b371e6dd9409342c3af8a25"
+    },
+    "the-judgement": {
+      "source": "Balanced-by-Daylight",
+      "source_file": "Judgment.webp",
+      "sha256": "1facceb0b23a5308db41aa1cb906b697db8a8eea6cb994797fde1ebd4f871e6c"
+    },
+    "the-knight": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Knight.webp",
+      "sha256": "210aff9ea04cb0cdab3ba6587f4a980ffbf213c6c61f4b15f4bc1a22bdd2c355"
+    },
+    "the-krasue": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Krasue.webp",
+      "sha256": "3902ca888f2d5d10b2b00af60f63da85a6cd32dfc268434bea3d0c352c2442df"
+    },
+    "the-legion": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Legion.webp",
+      "sha256": "0e765facd07daa558fd5745c1f224d1e98145565a576c8eceae65f5d7fb27392"
+    },
+    "the-lich": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Lich.webp",
+      "sha256": "c26038113ca3a071c0887a95bfe68fd6438909cdcfffa2d932792b0676c7961c"
+    },
+    "the-mastermind": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Mastermind.webp",
+      "sha256": "33d7733cd7e7122dae08ba2fdab06f23b33f893b800fefdd77a66df2c83a7cd5"
+    },
+    "the-nemesis": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Nemesis.webp",
+      "sha256": "21a23077c37c273a1c58952270e29157601595d9c2797808e75c3f744dae67c5"
+    },
+    "the-nightmare": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Nightmare.webp",
+      "sha256": "d86e3d9d342da010f91d0be9d3f106152121ffa1f38ff87d89bf9906e990d602"
+    },
+    "the-nurse": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Nurse.webp",
+      "sha256": "d7e0a2195f9b4b7222188d741abf9cd5369c2f42a69d527d78635b567d5ed2b0"
+    },
+    "the-oni": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Oni.webp",
+      "sha256": "618449db0e85602032457593cd2af81cad495d3c3565c45ccc9e2a91c0d7d3d7"
+    },
+    "the-onryo": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Onryo.webp",
+      "sha256": "9f5791f9def45d7d509045efb16cf42e1d05ce8dc35182f8b30c9835082b9c81"
+    },
+    "the-pig": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Pig.webp",
+      "sha256": "89c36c86bc93bb3f50f035385ff1f906d8d03c40261f047b4acd1006e5bc2038"
+    },
+    "the-plague": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Plague.webp",
+      "sha256": "7c087e5f9f3c796728e88fa8581925d71646bd0702f61e22940c5c6a5fb8df66"
+    },
+    "the-shape": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Shape.webp",
+      "sha256": "4d1f44ea6719edd6f2efc1ccef112f638187f8aa05b856f7219c68ce5dfe7e2e"
+    },
+    "the-singularity": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Singularity.webp",
+      "sha256": "33d53d54a63d786f65a9142753661e05f7c73942705b63fd3e9d1404704f2e2b"
+    },
+    "the-skull-merchant": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "SkullMerchant.webp",
+      "sha256": "0057023463f9b469bb923670ea1a11386829f2d61e12a6de5aef2e9d6a1347bd"
+    },
+    "the-slasher": {
+      "source": "Balanced-by-Daylight",
+      "source_file": "Slasher.webp",
+      "sha256": "dc69dd4f2a13b896637d02ba670a876e094ca1c9707f92e1ae005faea293a3cc"
+    },
+    "the-spirit": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Spirit.webp",
+      "sha256": "c752727b46af9d0062854dc4418aff4e86555c50aea78439e1cf9105cfdc0bc5"
+    },
+    "the-terrifier": {
+      "source": "Balanced-by-Daylight",
+      "source_file": "Terrifier.webp",
+      "sha256": "6894b026ca5cdd4e9cd9833fab8ddf0ee94de72a192a88e2007d60c502857419"
+    },
+    "the-trapper": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Trapper.webp",
+      "sha256": "b5b70b2145d21402bc128084d34eeb4516fa2981f52fe187345c5641e7f800d1"
+    },
+    "the-trickster": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Trickster.webp",
+      "sha256": "81cc4569fb9f592d565b33c5d5c80deb8c7d1526ead52005053ddbc1d50571b5"
+    },
+    "the-twins": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Twins.webp",
+      "sha256": "8ed0ff583386c903b3fdc284ea310e5e5f71932749e188c2bfef50060b5533e9"
+    },
+    "the-unknown": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Unknown.webp",
+      "sha256": "361059d2232b07c29b15b77039d6273dfda885ae431f75e090208a9a0b5eadea"
+    },
+    "the-wraith": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Wraith.webp",
+      "sha256": "e42f65e61d160a132573ad815d4c3e77968a77dca7274a396c12d740a3f67dae"
+    },
+    "the-xenomorph": {
+      "source": "DBD-Balance-Checker",
+      "source_file": "Xenomorph.webp",
+      "sha256": "834e28e50f401613b85e76dc8a9a7335ce8617de9622e220760a7e2d51c0ca89"
+    }
+  }
+}
