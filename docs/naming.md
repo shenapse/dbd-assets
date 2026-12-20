@@ -37,6 +37,12 @@ segment := [a-z0-9]+ ( "-" [a-z0-9]+ )*
 Square killer icons use the same slugs as the tall portraits. See [killer icon sources](killer-icon-sources.json)
 for the source revisions, original filenames, and SHA-256 checksums.
 
+Item variants, item add-ons and offerings use either the WebP path above or an opaque PNG with
+the same basename and a rarity background. The manifest lists the exact paths. Historical names
+coexist with current ones. For example, `map/map` uses `images/items/map/icon.png`.
+See [item and offering sources](item-offering-sources.json)
+for the historical records, translations, icon URLs, and checksums.
+
 Each map in `data/entities/maps.json` has a required `realm` field containing a slug from
 `data/entities/realms.json`. For example, both Coal Tower variants use `the-macmillan-estate`.
 The assignments follow the [realm and map list](https://deadbydaylight.wiki.gg/wiki/World)
