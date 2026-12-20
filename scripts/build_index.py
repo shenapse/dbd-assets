@@ -9,7 +9,7 @@ for f in glob.glob(f"{ROOT}/data/entities/*.json"):
     data = json.load(open(f, encoding="utf-8"))
     json.dump(data, open(f"{out}/index/{n}", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 man = {}
-for p in sorted(glob.glob(f"{ROOT}/images/**/*.webp", recursive=True)):
+for p in sorted(p for ext in ("webp", "png") for p in glob.glob(f"{ROOT}/images/**/*.{ext}", recursive=True)):
     rel = os.path.relpath(p, f"{ROOT}/images"); b = open(p, "rb").read()
     man[rel] = {"size": len(b), "sha1": hashlib.sha1(b).hexdigest()}
 json.dump(man, open(f"{out}/manifest.json", "w"), indent=1)
