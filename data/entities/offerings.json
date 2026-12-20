@@ -1,7 +1,23 @@
 {
+  "airlock-doors": {
+    "name": "Airlock Doors",
+    "side": "both"
+  },
+  "alien-flora": {
+    "name": "Alien Flora",
+    "side": "both"
+  },
   "annotated-blueprint": {
     "name": "Annotated Blueprint",
     "side": "killer"
+  },
+  "azarov-s-key": {
+    "name": "Azarov's Key",
+    "side": "both"
+  },
+  "beef-tallow-mixture": {
+    "name": "Beef Tallow Mixture",
+    "side": "both"
   },
   "black-salt-statuette": {
     "name": "Black Salt Statuette",
@@ -11,9 +27,17 @@
     "name": "Bloodied Blueprint",
     "side": "killer"
   },
+  "bloody-party-streamers": {
+    "name": "Bloody Party Streamers",
+    "side": "both"
+  },
   "chalk-pouch": {
     "name": "Chalk Pouch",
     "side": "survivor"
+  },
+  "charred-wedding-photograph": {
+    "name": "Charred Wedding Photograph",
+    "side": "both"
   },
   "clear-reagent": {
     "name": "Clear Reagent",
@@ -23,6 +47,10 @@
     "name": "Cream Chalk Pouch",
     "side": "survivor"
   },
+  "crow-s-eye": {
+    "name": "Crow's Eye",
+    "side": "both"
+  },
   "cut-coin": {
     "name": "Cut Coin",
     "side": "killer"
@@ -31,13 +59,29 @@
     "name": "Cypress Memento Mori",
     "side": "killer"
   },
+  "damaged-photo": {
+    "name": "Damaged Photo",
+    "side": "both"
+  },
+  "dusty-noose": {
+    "name": "Dusty Noose",
+    "side": "both"
+  },
   "ebony-memento-mori": {
     "name": "Ebony Memento Mori",
     "side": "killer"
   },
+  "escape-cake": {
+    "name": "Escape! Cake",
+    "side": "survivor"
+  },
   "faint-reagent": {
     "name": "Faint Reagent",
     "side": "killer"
+  },
+  "grandma-s-cookbook": {
+    "name": "Grandma's Cookbook",
+    "side": "both"
   },
   "hartshorne-rewards-tote": {
     "name": "Hartshorne Rewards Tote",
@@ -47,6 +91,14 @@
     "name": "Hazy Reagent",
     "side": "killer"
   },
+  "heart-locket": {
+    "name": "Heart Locket",
+    "side": "both"
+  },
+  "ichorous-loam": {
+    "name": "Ichorous Loam",
+    "side": "both"
+  },
   "ivory-chalk-pouch": {
     "name": "Ivory Chalk Pouch",
     "side": "survivor"
@@ -54,6 +106,18 @@
   "ivory-memento-mori": {
     "name": "Ivory Memento Mori",
     "side": "killer"
+  },
+  "jigsaw-piece": {
+    "name": "Jigsaw Piece",
+    "side": "both"
+  },
+  "macmillan-s-phalanx-bone": {
+    "name": "MacMillan's Phalanx Bone",
+    "side": "both"
+  },
+  "mary-s-letter": {
+    "name": "Mary's Letter",
+    "side": "both"
   },
   "mouldy-oak": {
     "name": "Mouldy Oak",
@@ -75,6 +139,14 @@
     "name": "Rotten Oak",
     "side": "killer"
   },
+  "rpd-badge": {
+    "name": "RPD Badge",
+    "side": "both"
+  },
+  "sacrificial-ward": {
+    "name": "Sacrificial Ward",
+    "side": "both"
+  },
   "salt-pouch": {
     "name": "Salt Pouch",
     "side": "survivor"
@@ -82,6 +154,18 @@
   "scratched-coin": {
     "name": "Scratched Coin",
     "side": "killer"
+  },
+  "shattered-glasses": {
+    "name": "Shattered Glasses",
+    "side": "both"
+  },
+  "shiny-coin": {
+    "name": "Shiny Coin",
+    "side": "survivor"
+  },
+  "shroud-of-binding": {
+    "name": "Shroud of Binding",
+    "side": "survivor"
   },
   "shroud-of-separation": {
     "name": "Shroud of Separation",
@@ -94,6 +178,18 @@
   "shroud-of-vanishing": {
     "name": "Shroud of Vanishing",
     "side": "killer"
+  },
+  "strode-realty-key": {
+    "name": "Strode Realty Key",
+    "side": "both"
+  },
+  "survivor-pudding": {
+    "name": "Survivor Pudding",
+    "side": "killer"
+  },
+  "the-last-mask": {
+    "name": "The Last Mask",
+    "side": "both"
   },
   "torn-blueprint": {
     "name": "Torn Blueprint",
@@ -110,5 +206,9 @@
   "vigo-s-shroud": {
     "name": "Vigo's Shroud",
     "side": "survivor"
+  },
+  "yamaoka-family-crest": {
+    "name": "Yamaoka Family Crest",
+    "side": "both"
   }
 }
