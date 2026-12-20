@@ -79,7 +79,13 @@ for side in ("killer", "survivor"):
 
 # images <-> records
 expected = {}
-def exp(path, label): expected[path] = label
+def exp(path, label):
+    # Item and offering icons can have one opaque PNG in place of a WebP.
+    if path.startswith(("items/", "offerings/")):
+        png = os.path.splitext(path)[0] + ".png"
+        if os.path.isfile(f"{ROOT}/images/{png}"):
+            path = png
+    expected[path] = label
 # A renamed perk keeps its old file: "renamed_from": {"slug": <old slug>, "name": <old name>} -> image stored under the old slug.
 for side in ("killer", "survivor"):
     recs = ent[f"perks-{side}"]
@@ -144,8 +150,11 @@ MIN_SIZES = [(r"^perks/", (256, 256)), (r"^offerings/", (256, 256)), (r"^powers/
              (r"^killers/icon/", (512, 512)), (r"^(killers/portrait|survivors/portrait)/", (400, 800))]
 for p in sorted(have):
     want = next((sz for rx, sz in MIN_SIZES if re.match(rx, p)), None)
-    if want is None or not p.endswith(".webp"): continue
-    with Image.open(f"{ROOT}/images/{p}") as im: got = im.size
+    if want is None or not p.endswith((".webp", ".png")): continue
+    with Image.open(f"{ROOT}/images/{p}") as im:
+        got = im.size
+        if p.endswith(".png") and (im.format != "PNG" or im.convert("RGBA").getchannel("A").getextrema() != (255, 255)):
+            errors.append(f"images/{p}: expected an opaque PNG")
     if got[0] < want[0] or got[1] < want[1]:
         warns.append(f"image too small: images/{p} is {got[0]}x{got[1]}, minimum {want[0]}x{want[1]}")
 

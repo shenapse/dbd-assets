@@ -104,9 +104,29 @@
     "name": "Braided Bauble",
     "rarity": 2
   },
+  "key/eroded-token": {
+    "item": "key",
+    "name": "Eroded Token",
+    "rarity": 1
+  },
   "key/friendship-charm": {
     "item": "key",
     "name": "Friendship Charm",
+    "rarity": 0
+  },
+  "key/milky-glass": {
+    "item": "key",
+    "name": "Milky Glass",
+    "rarity": 3
+  },
+  "key/prayer-beads": {
+    "item": "key",
+    "name": "Prayer Beads",
+    "rarity": 1
+  },
+  "key/prayer-rope": {
+    "item": "key",
+    "name": "Prayer Rope",
     "rarity": 0
   },
   "key/shrill-whistle": {
@@ -129,6 +149,16 @@
     "name": "Crimson Stamp",
     "rarity": 4
   },
+  "map/crystal-bead": {
+    "item": "map",
+    "name": "Crystal Bead",
+    "rarity": 3
+  },
+  "map/glass-bead": {
+    "item": "map",
+    "name": "Glass Bead",
+    "rarity": 1
+  },
   "map/glowing-ink": {
     "item": "map",
     "name": "Glowing Ink",
@@ -139,10 +169,35 @@
     "name": "Gnarled Compass",
     "rarity": 1
   },
+  "map/map-addendum": {
+    "item": "map",
+    "name": "Map Addendum",
+    "rarity": 0
+  },
+  "map/odd-stamp": {
+    "item": "map",
+    "name": "Odd Stamp",
+    "rarity": 2
+  },
+  "map/red-twine": {
+    "item": "map",
+    "name": "Red Twine",
+    "rarity": 1
+  },
   "map/sharpened-flint": {
     "item": "map",
     "name": "Sharpened Flint",
     "rarity": 3
+  },
+  "map/unusual-stamp": {
+    "item": "map",
+    "name": "Unusual Stamp",
+    "rarity": 1
+  },
+  "map/yellow-wire": {
+    "item": "map",
+    "name": "Yellow Wire",
+    "rarity": 1
   },
   "med-kit/abdominal-dressing": {
     "item": "med-kit",

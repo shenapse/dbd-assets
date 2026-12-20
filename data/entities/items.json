@@ -86,6 +86,14 @@
         "name": "Cryptic Map",
         "rarity": 0
       },
+      "map": {
+        "name": "Map",
+        "rarity": 2
+      },
+      "rainbow-map": {
+        "name": "Rainbow Map",
+        "rarity": 4
+      },
       "scribbled-map": {
         "name": "Scribbled Map",
         "rarity": 1

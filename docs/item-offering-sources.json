@@ -1,0 +1,251 @@
+{
+  "retrieved_on": "2026-12-21",
+  "legacy_data": {
+    "en": "https://cdn.jsdelivr.net/npm/@stephenpoole/deadbydaylight@6.1.0/dist/src/en/deadbydaylight.js",
+    "jp": "https://cdn.jsdelivr.net/npm/@stephenpoole/deadbydaylight@6.1.0/dist/src/jp/deadbydaylight.js",
+    "ko": "https://cdn.jsdelivr.net/npm/@stephenpoole/deadbydaylight@6.1.0/dist/src/ko/deadbydaylight.js"
+  },
+  "offerings_data": [
+    "https://dbd.tricky.lol/api/offerings",
+    "https://dbd.tricky.lol/api/offerings?locale=ja",
+    "https://dbd.tricky.lol/api/offerings?locale=ko"
+  ],
+  "offerings_icons": "https://dbd.source.gs/offerings/",
+  "notes": [
+    "Map and Rainbow Map and the listed key and map add-ons use historical names and rarities. Current variants and add-ons remain separate.",
+    "Shroud of Binding and Dusty Noose also use historical names and artwork. The other offerings use game data matched by offering ID across locales.",
+    "Japanese Shroud of Binding is 団結の覆布. Shroud of Union is 同盟の覆布.",
+    "Opaque 256×256 browser renders of the listed foreground icons over the wiki rarity backgrounds on #101010. The background field identifies the CSS variable. These are composites, not captures from a running game. Checksums cover the finished PNGs."
+  ],
+  "images": {
+    "images/items/map/icon.png": {
+      "data_id": "MAP",
+      "url": "https://deadbydaylight.wiki.gg/images/IconItems_map.png",
+      "background": "--rare-item-bg",
+      "sha256": "11a4dc945c851b7955b7a105dfa52e6c7cb32e7c759529b980916e7e38cac621"
+    },
+    "images/items/map/variants/rainbow-map.png": {
+      "data_id": "RAINBOW_MAP",
+      "url": "https://deadbydaylight.wiki.gg/images/IconItems_rainbowMap.png",
+      "background": "--visceral-item-bg",
+      "sha256": "f9cee559b9ca71a282c6b89306d90389f9a34327916c93a2d2d4848dd35996cf"
+    },
+    "images/items/key/addons/prayer-rope.png": {
+      "data_id": "PRAYER_ROPE",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_prayerRope.png",
+      "background": "--common-addon-bg",
+      "sha256": "a3cd600fe6b3f7844da0b271c14984dc0a2fa9e877f30461e4e27a96e37cabc1"
+    },
+    "images/items/key/addons/prayer-beads.png": {
+      "data_id": "PRAYER_BEADS",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_prayerBeads.png",
+      "background": "--uncommon-addon-bg",
+      "sha256": "b6c64ef893abce99a20b342ee54ceefd46cf1c3505ae96407f63625eaa68a579"
+    },
+    "images/items/key/addons/eroded-token.png": {
+      "data_id": "ERODED_TOKEN",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_erodedToken.png",
+      "background": "--uncommon-addon-bg",
+      "sha256": "337b1b4f432f0c087d1e0c0b456945ff28f047a674d084d7ed683d959a6f4442"
+    },
+    "images/items/key/addons/milky-glass.png": {
+      "data_id": "MILKY_GLASS",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_milkyGlass.png",
+      "background": "--very-rare-addon-bg",
+      "sha256": "a348081a79fff1eb4f922d705861b78d25c40e41af6ad1d4ff1b9e2272f04765"
+    },
+    "images/items/map/addons/map-addendum.png": {
+      "data_id": "MAP_ADDENDUM",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_mapAddendum.png",
+      "background": "--common-addon-bg",
+      "sha256": "5990853ca50c8b4aff8e53d87811ef13201700461ad4d2c6107c31bd5ffe4392"
+    },
+    "images/items/map/addons/yellow-wire.png": {
+      "data_id": "YELLOW_WIRE",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_yellowWire.png",
+      "background": "--uncommon-addon-bg",
+      "sha256": "7fbd516e56566bed060f66662848721740f52f45dcf2a1273e679fe7f9c0e44f"
+    },
+    "images/items/map/addons/unusual-stamp.png": {
+      "data_id": "UNUSUAL_STAMP",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_stampUnusual.png",
+      "background": "--uncommon-addon-bg",
+      "sha256": "f91d240b7c780b2a4b032ed2826c3615fe1fdac104e25bbbd828b304248b1d7c"
+    },
+    "images/items/map/addons/odd-stamp.png": {
+      "data_id": "ODD_STAMP",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_oddStamp.png",
+      "background": "--rare-addon-bg",
+      "sha256": "4826c05160d0ef5086c18b9900dd206f688bab9e1eeeef70a15115c9c9864ce8"
+    },
+    "images/items/map/addons/glass-bead.png": {
+      "data_id": "GLASS_BEAD",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_glassBead.png",
+      "background": "--uncommon-addon-bg",
+      "sha256": "a7d657d413916bab1b7a42a74a04e6e4934c8f2da6cad64ff890f3c16c979838"
+    },
+    "images/items/map/addons/crystal-bead.png": {
+      "data_id": "CRYSTAL_BEAD",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_crystalBead.png",
+      "background": "--very-rare-addon-bg",
+      "sha256": "ee66cbf96f0a089e6c358d25f5e440fe200d4e9e76f731214e0327ce8ca92bb2"
+    },
+    "images/items/map/addons/red-twine.png": {
+      "data_id": "RED_TWINE",
+      "url": "https://deadbydaylight.wiki.gg/images/IconAddon_redTwine.png",
+      "background": "--uncommon-addon-bg",
+      "sha256": "8a0601e110e49a15815de12db3426590a6c97301330306c1469a34bacbf6ba7a"
+    },
+    "images/offerings/sacrificial-ward.png": {
+      "data_id": "SacrificalWard",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/sacrificalward-62291c.webp",
+      "background": "--common-offering-bg",
+      "sha256": "f8a9956578a807f93aee6a40c124dfeb98c5855c98d244642f9a22b253a87c2d"
+    },
+    "images/offerings/shroud-of-binding.png": {
+      "data_id": "SHROUD_OF_BINDING",
+      "url": "https://deadbydaylight.wiki.gg/images/IconFavors_shroudOfBinding.png",
+      "background": "--very-rare-offering-bg",
+      "sha256": "82ffe1a60f1b01394535abe0c6771548efbea90fbe6a370c9d2cc69483683bb9"
+    },
+    "images/offerings/shiny-coin.png": {
+      "data_id": "ShinyCoin",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/shinycoin-a49bf8.webp",
+      "background": "--very-rare-offering-bg",
+      "sha256": "79ef89e9c82b1014a02aa25c85e2a47c3dc0ded718ecc017a2d99c39a2c72e0b"
+    },
+    "images/offerings/escape-cake.png": {
+      "data_id": "EscapeCake",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/escapecake-6f0fab.webp",
+      "background": "--uncommon-offering-bg",
+      "sha256": "5055a0f7943546250b7e7ae26dca5c93ded17fd335a9c7e8e4d69a95ce69fdd6"
+    },
+    "images/offerings/survivor-pudding.png": {
+      "data_id": "SurvivorPudding",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/survivorpudding-763877.webp",
+      "background": "--uncommon-offering-bg",
+      "sha256": "adf4151fb63755d07d7d5e1307024feb4f48a57f8c95bf356740d71aceb82ca1"
+    },
+    "images/offerings/bloody-party-streamers.png": {
+      "data_id": "BloodyPartyStreamers",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/bloodypartystreamers-bf6a36.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "8bd28144835ed4c85a48c4787d45770f336ec8a274e8c8ec044f4fcf39f42683"
+    },
+    "images/offerings/macmillan-s-phalanx-bone.png": {
+      "data_id": "MacMillanPhalanxBone",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/macmillanphalanxbone-9be622.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "6626b96ff8ee69e9e07a60db9ecbbc20e3f1613bb35e7ff1e12ee368d2528708"
+    },
+    "images/offerings/azarov-s-key.png": {
+      "data_id": "AzarovKey",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/azarovkey-e73256.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "ede4b7fad3a0cb087492f3dcbfbb2d5543d557fbb78b721d4adbeb52a47f02f8"
+    },
+    "images/offerings/heart-locket.png": {
+      "data_id": "HeartLocket",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/heartlocket-4d6a54.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "b039ed43889e5558c54c36a55d36dd8cd59536b361f66158ff1ef487da4b5f56"
+    },
+    "images/offerings/charred-wedding-photograph.png": {
+      "data_id": "CharredWeddingPhotograph",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/charredweddingphotograph-93c288.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "153c12fe37b47eef15ca6182de6fe38928f09010431d056fd8276a62c7559b1b"
+    },
+    "images/offerings/strode-realty-key.png": {
+      "data_id": "StrodeRealtyKey",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/stroderealtykey-2b7843.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "00dba6c4f5f096a4e8521bce09f9e01685c52339d0e62b55f427379a4d446705"
+    },
+    "images/offerings/grandma-s-cookbook.png": {
+      "data_id": "GranmasCookbook",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/granmascookbook-b898fa.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "cccc5507ec683b430471a606e2dc720a1a866147edaa71774c0e48703432adf7"
+    },
+    "images/offerings/shattered-glasses.png": {
+      "data_id": "ShatteredGlasses",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/shatteredglasses-8339e8.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "9b48e6cdb13ee4234e6e084b54cf1952157701d337ab03b1647d944725386747"
+    },
+    "images/offerings/the-last-mask.png": {
+      "data_id": "TheLastMask",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/thelastmask-ae4d81.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "a02f8a8b0fe32eeb63741d2e9c12b8d36b6127228843bffe42257d3222a388aa"
+    },
+    "images/offerings/jigsaw-piece.png": {
+      "data_id": "Jigsawpiece",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/jigsawpiece-9834e1.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "c60da02e87fa43918a9f03f7274d6cf7ce8c1c64d816f79641db435234de47c1"
+    },
+    "images/offerings/yamaoka-family-crest.png": {
+      "data_id": "JapaneseCountrySide",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/japanesecountryside-e0b3f4.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "84fdd827212d02884888c97ff8616f80b2ad88cb6121fca6de290ffd0f2f97f7"
+    },
+    "images/offerings/damaged-photo.png": {
+      "data_id": "KenyaThemeOffering",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/kenyathemeoffering-32adb7.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "171a3b5cd8a8c28e74bb4d58cbd8b2e5529b2b87513f1a3ad1bda8794bead175"
+    },
+    "images/offerings/dusty-noose.png": {
+      "data_id": "DUSTY_NOOSE",
+      "url": "https://deadbydaylight.wiki.gg/images/IconFavors_dustyNoose.png",
+      "background": "--rare-offering-bg",
+      "sha256": "6442b6796f7959bcc3e3ccf10ec9d62b9622e906a0e32c02559e0d0bceb86e3e"
+    },
+    "images/offerings/mary-s-letter.png": {
+      "data_id": "WalesThemeOffering",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/walesthemeoffering-09a244.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "b83e5de5a9ebe366e5d4aa95da25d58ca0a2013a71fc361d2ddc9796cac8b7ad"
+    },
+    "images/offerings/rpd-badge.png": {
+      "data_id": "EclipseThemeOffering",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/eclipsethemeoffering-351024.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "d8ff2e0d263f4a1a238568ea5a7c09a877837a36dd19171155f9762967f69e58"
+    },
+    "images/offerings/crow-s-eye.png": {
+      "data_id": "IonThemeOffering",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/ionthemeoffering-be67e2.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "3389365cc064130a25325fa717076c5f8126ce87edea87f755c4e3dbc01aa64c"
+    },
+    "images/offerings/ichorous-loam.png": {
+      "data_id": "MeteorThemeOffering",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/meteorthemeoffering-8e03ed.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "3f23f418a743166c7e70f31e9ecf06970e3219cf7be613110acbfb5eb2cbd09a"
+    },
+    "images/offerings/beef-tallow-mixture.png": {
+      "data_id": "QuantumThemeOffering",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/quantumthemeoffering-e2ceec.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "b2036a4998c4f485bd6b27e45eaa9605b485461050459e56b1a34e27e9acccca"
+    },
+    "images/offerings/alien-flora.png": {
+      "data_id": "UmbraThemeOffering",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/umbrathemeoffering-be965d.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "c130b82800d9b9a25cd788b9c4ea8fe83d4d6ba210e9d28c6d8ba4f48b284a89"
+    },
+    "images/offerings/airlock-doors.png": {
+      "data_id": "WormholeThemeOffering",
+      "url": "https://cdn.source.gs/dead-by-daylight/img/wormholethemeoffering-21cb08.webp",
+      "background": "--rare-offering-bg",
+      "sha256": "96884e7ddaee1cc7569a653224381e1f0acd530cf3dafff074803f3337cd4a09"
+    }
+  },
+  "backgrounds": "https://deadbydaylight.wiki.gg/wiki/MediaWiki:Base64Files.css"
+}
