@@ -52,6 +52,16 @@
       "source_sha256": "665019975e094ad0c0cbd7ab3a561c0398aaab1162ae94066b08b00059e07c0f",
       "path": "images/survivors/portrait/aestri-yazar.webp"
     },
+    "alan-wake": {
+      "page_url": "https://deadbydaylight.wiki.gg/wiki/Alan_Wake",
+      "image_url": "https://deadbydaylight.wiki.gg/images/S40_storeBackground.png",
+      "source_size": [
+        512,
+        1024
+      ],
+      "source_sha256": "213fe0d9d0b75f50483c118bd01bba16455334132efca13a292399012a14571a",
+      "path": "images/survivors/portrait/alan-wake.webp"
+    },
     "ashley-j-williams": {
       "page_url": "https://deadbydaylight.wiki.gg/wiki/Ashley_J._Williams",
       "image_url": "https://deadbydaylight.wiki.gg/images/StoreBackground_AW.png",
@@ -352,6 +362,17 @@
       "source_sha256": "fe91151a39b674984dce0f752df78dcf8c8872363f0fe3950efc1a12c1e50d7b",
       "path": "images/survivors/portrait/nea-karlsson.webp"
     },
+    "nicolas-cage": {
+      "page_url": "https://deadbydaylight.wiki.gg/wiki/Nicolas_Cage",
+      "image_url": "https://deadbydaylight.wiki.gg/images/S38_charPreview_portrait.png",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "source_sha256": "106793a1c21c733e037fd8bff1c05dba76d41f5dbe46994936247c54f23fe4fb",
+      "path": "images/survivors/portrait/nicolas-cage.webp",
+      "note": "Exception to processing: no transparent full-height art on the wiki, so the opaque square preview is center-cropped to x=244..756."
+    },
     "orela-rose": {
       "page_url": "https://deadbydaylight.wiki.gg/wiki/Orela_Rose",
       "image_url": "https://deadbydaylight.wiki.gg/images/S46_storeBackground.png",
@@ -411,6 +432,16 @@
       ],
       "source_sha256": "4e875ebdfd03700338daabc19f1b89b9d22eb0276e5bb2baa693be38deae12c1",
       "path": "images/survivors/portrait/sable-ward.webp"
+    },
+    "shane-wiigwaas": {
+      "page_url": "https://deadbydaylight.wiki.gg/wiki/Shane_Wiigwaas",
+      "image_url": "https://deadbydaylight.wiki.gg/images/S53_storeBackground.png",
+      "source_size": [
+        512,
+        1024
+      ],
+      "source_sha256": "c8a1e4f49190e00867f6da30464bec76f59b61644334d18cc9da264f7fdad9e2",
+      "path": "images/survivors/portrait/shane-wiigwaas.webp"
     },
     "sienna-shaw": {
       "page_url": "https://deadbydaylight.wiki.gg/wiki/Sienna_Shaw",

@@ -71,12 +71,12 @@
       }
     },
     "survivor": {
-      "total": 1225,
-      "translated": 1213,
-      "missing": 12,
+      "total": 1261,
+      "translated": 1244,
+      "missing": 17,
       "sources": {
-        "tricky": 1021,
-        "character-label": 51,
+        "tricky": 1049,
+        "character-label": 54,
         "kamigame": 137,
         "atwiki": 4
       }
@@ -182,6 +182,12 @@
     "aestri-yazar/treasure-collector": "S42_outfit_01_03",
     "aestri-yazar/treasure-hunter": "S42_outfit_01_01",
     "aestri-yazar/treasure-seeker": "S42_outfit_01_02",
+    "alan-wake/alan-wake-classic": "S40_outfit_008",
+    "alan-wake/bright-falls": "S40_outfit_009",
+    "alan-wake/darker-side": "S40_outfit_010",
+    "alan-wake/darker-side-deep-rift": "S40_outfit_010_01",
+    "alan-wake/rose-marigold": "S40_outfit_007",
+    "alan-wake/saga-anderson": "S40_outfit_006",
     "ashley-j-williams/ashy-slashy": "ML_outfit_007",
     "ashley-j-williams/ashy-slashy-deep-rift": "ML_outfit_007_01",
     "ashley-j-williams/finale": "ML_outfit_008",
@@ -869,6 +875,17 @@
     "nea-karlsson/undaunted-teenager": "NK_outfit_016",
     "nea-karlsson/vigo-s-disciple": "NK_outfit_017",
     "nea-karlsson/virtual-skater": "NK_outfit_032",
+    "nicolas-cage/final-showdown": "S38_outfit_012",
+    "nicolas-cage/gorgon-drip": "S38_outfit_009",
+    "nicolas-cage/kaiju-fighter": "S38_outfit_014",
+    "nicolas-cage/masquerade-actor": "S38_outfit_013",
+    "nicolas-cage/night-out": "S38_outfit_011",
+    "nicolas-cage/party-animal": "S38_outfit_007",
+    "nicolas-cage/quiet-holidays": "S38_outfit_010",
+    "nicolas-cage/sunset-racer": "S38_outfit_006",
+    "nicolas-cage/tough-guy": "S38_outfit_008",
+    "nicolas-cage/tough-guy-deep-rift": "S38_outfit_008_01",
+    "nicolas-cage/tragic-hero": "S38_outfit_015",
     "orela-rose/bank-meeting": "S46_outfit_01_01",
     "orela-rose/beachside-emergency": "S46_outfit_009",
     "orela-rose/day-shift": "S46_outfit_02",
@@ -945,6 +962,17 @@
     "sable-ward/vicious-splendor": "S41_outfit_01_02",
     "sable-ward/whimsical-weather": "S41_outfit_009",
     "sable-ward/winged-interlude": "S41_outfit_008",
+    "shane-wiigwaas/former-apprentice": "S53_outfit_01_01",
+    "shane-wiigwaas/former-booking-agent": "S53_outfit_01_02",
+    "shane-wiigwaas/former-powwow-mc": "S53_outfit_01_03",
+    "shane-wiigwaas/law-school-days": "S53_outfit_02_01",
+    "shane-wiigwaas/law-school-nights": "S53_outfit_02",
+    "shane-wiigwaas/ride-away": "S53_outfit_01_CV04",
+    "shane-wiigwaas/ride-on": "S53_outfit_01_CV01",
+    "shane-wiigwaas/ride-out": "S53_outfit_01_CV02",
+    "shane-wiigwaas/ride-through": "S53_outfit_01_CV03",
+    "shane-wiigwaas/white-woodland-regalia": "S53_outfit_006_01",
+    "shane-wiigwaas/woodland-regalia": "S53_outfit_006",
     "steve-harrington/high-school-hunk": "QM_Outfit_009",
     "steve-harrington/jonathan-byers": "QM_Outfit_010",
     "steve-harrington/last-minute-babysitter": "QM_outfit_006",
@@ -2218,7 +2246,10 @@
     "yoichi-asakawa/yoichi-asakawa": "yoichi-asakawa",
     "yui-kimura/yui-kimura": "yui-kimura",
     "yun-jin-lee/lee-yun-jin": "yun-jin-lee",
-    "zarina-kassir/zarina-kassir": "zarina-kassir"
+    "zarina-kassir/zarina-kassir": "zarina-kassir",
+    "alan-wake/alan-wake": "alan-wake",
+    "nicolas-cage/nicolas-cage": "nicolas-cage",
+    "shane-wiigwaas/shane-wiigwaas": "shane-wiigwaas"
   },
   "label_notes": {
     "dwight-fairfield/dead-end-job": {
@@ -2338,7 +2369,28 @@
           "S34_outfit_028.png"
         ],
         "reason": "Japanese outfit name could not be verified in the consulted sources."
+      },
+      "alan-wake/bloody-alan-wake": {
+        "name": "Bloody Alan Wake",
+        "reason": "Japanese outfit name could not be verified in the consulted sources."
+      },
+      "nicolas-cage/bloody-nicolas-cage": {
+        "name": "Bloody Nicolas Cage",
+        "reason": "Japanese outfit name could not be verified in the consulted sources."
+      },
+      "shane-wiigwaas/bloody-shane-wiigwaas": {
+        "name": "Bloody Shane Wiigwaas",
+        "reason": "Japanese outfit name could not be verified in the consulted sources."
+      },
+      "shane-wiigwaas/case-study": {
+        "name": "Case Study",
+        "reason": "Japanese outfit name could not be verified in the consulted sources."
+      },
+      "shane-wiigwaas/zombie-esq": {
+        "name": "Zombie, Esq",
+        "reason": "Japanese outfit name could not be verified in the consulted sources."
       }
     }
-  }
+  },
+  "later_additions": "Alan Wake, Nicolas Cage and Shane Wiigwaas outfits matched by English name and character ID prefix against the same cosmetics API (game version 10.3.2), fetched 2026-12-24."
 }
