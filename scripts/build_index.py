@@ -7,6 +7,18 @@ out = f"{ROOT}/dist"; os.makedirs(f"{out}/index", exist_ok=True)
 for f in glob.glob(f"{ROOT}/data/entities/*.json"):
     n = os.path.basename(f)
     data = json.load(open(f, encoding="utf-8"))
+    # names: {lang: translated name}; powers.json names the killer's power as power_names.
+    for field, src in (("names", n), *((("power_names", "powers.json"),) if n == "killers.json" else ())):
+        for i18n in sorted(glob.glob(f"{ROOT}/data/i18n/*/{src}")):
+            lang = os.path.basename(os.path.dirname(i18n))
+            for k, name in json.load(open(i18n, encoding="utf-8")).items():
+                data[k].setdefault(field, {})[lang] = name
+    if n == "items.json":
+        for i18n in sorted(glob.glob(f"{ROOT}/data/i18n/*/item-variants.json")):
+            lang = os.path.basename(os.path.dirname(i18n))
+            for k, name in json.load(open(i18n, encoding="utf-8")).items():
+                item, variant = k.split("/")
+                data[item].setdefault("variant_names", {}).setdefault(variant, {})[lang] = name
     json.dump(data, open(f"{out}/index/{n}", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 man = {}
 for p in sorted(p for ext in ("webp", "png") for p in glob.glob(f"{ROOT}/images/**/*.{ext}", recursive=True)):
