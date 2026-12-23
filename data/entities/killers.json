@@ -1,137 +1,227 @@
 {
   "the-animatronic": {
-    "name": "The Animatronic"
+    "name": "The Animatronic",
+    "chapter": "five-nights-at-freddy-s",
+    "power": "Fazbear's Fright"
   },
   "the-artist": {
-    "name": "The Artist"
+    "name": "The Artist",
+    "chapter": "portrait-of-a-murder",
+    "power": "Birds of Torment"
   },
   "the-blight": {
-    "name": "The Blight"
+    "name": "The Blight",
+    "chapter": "descend-beyond",
+    "power": "Blighted Corruption"
   },
   "the-cannibal": {
-    "name": "The Cannibal"
+    "name": "The Cannibal",
+    "chapter": "leatherface",
+    "power": "Bubba's Chainsaw"
   },
   "the-cenobite": {
-    "name": "The Cenobite"
+    "name": "The Cenobite",
+    "chapter": "hellraiser",
+    "power": "Summons of Pain"
   },
   "the-clown": {
-    "name": "The Clown"
+    "name": "The Clown",
+    "chapter": "curtain-call",
+    "power": "The Afterpiece Tonic"
   },
   "the-dark-lord": {
-    "name": "The Dark Lord"
+    "name": "The Dark Lord",
+    "chapter": "castlevania",
+    "power": "Vampiric Shift"
   },
   "the-deathslinger": {
-    "name": "The Deathslinger"
+    "name": "The Deathslinger",
+    "chapter": "chains-of-hate",
+    "power": "The Redeemer"
   },
   "the-demogorgon": {
-    "name": "The Demogorgon"
+    "name": "The Demogorgon",
+    "chapter": "stranger-things",
+    "power": "Of the Abyss"
   },
   "the-doctor": {
-    "name": "The Doctor"
+    "name": "The Doctor",
+    "chapter": "spark-of-madness",
+    "power": "Carter's Spark"
   },
   "the-dredge": {
-    "name": "The Dredge"
+    "name": "The Dredge",
+    "chapter": "roots-of-dread",
+    "power": "Reign of Darkness"
   },
   "the-executioner": {
-    "name": "The Executioner"
+    "name": "The Executioner",
+    "chapter": "silent-hill",
+    "power": "Rites of Judgment"
   },
   "the-first": {
-    "name": "The First"
+    "name": "The First",
+    "chapter": "stranger-things-chapter-2",
+    "power": "Test Subject #001"
   },
   "the-ghost-face": {
-    "name": "The Ghost Face"
+    "name": "The Ghost Face",
+    "chapter": "ghost-face",
+    "power": "Night Shroud"
   },
   "the-ghoul": {
-    "name": "The Ghoul"
+    "name": "The Ghoul",
+    "chapter": "tokyo-ghoul",
+    "power": "One-Eyed Terror"
   },
   "the-good-guy": {
-    "name": "The Good Guy"
+    "name": "The Good Guy",
+    "chapter": "chucky",
+    "power": "Playtime's Over"
   },
   "the-hag": {
-    "name": "The Hag"
+    "name": "The Hag",
+    "chapter": "of-flesh-and-mud",
+    "power": "Blackened Catalyst"
   },
   "the-hillbilly": {
-    "name": "The Hillbilly"
+    "name": "The Hillbilly",
+    "chapter": "base-game",
+    "power": "Chainsaw"
   },
   "the-houndmaster": {
-    "name": "The Houndmaster"
+    "name": "The Houndmaster",
+    "chapter": "doomed-course",
+    "power": "Scent of Blood"
   },
   "the-huntress": {
-    "name": "The Huntress"
+    "name": "The Huntress",
+    "chapter": "a-lullaby-for-the-dark",
+    "power": "Hunting Hatchets"
   },
   "the-judgement": {
-    "name": "The Judgement"
+    "name": "The Judgement",
+    "chapter": "chorus-of-sin",
+    "power": "Will of the Gods"
   },
   "the-knight": {
-    "name": "The Knight"
+    "name": "The Knight",
+    "chapter": "forged-in-fog",
+    "power": "Guardia Compagnia"
   },
   "the-krasue": {
-    "name": "The Krasue"
+    "name": "The Krasue",
+    "chapter": "sinister-grace",
+    "power": "Unbodied Flesh"
   },
   "the-legion": {
-    "name": "The Legion"
+    "name": "The Legion",
+    "chapter": "darkness-among-us",
+    "power": "Feral Frenzy"
   },
   "the-lich": {
-    "name": "The Lich"
+    "name": "The Lich",
+    "chapter": "dungeons-dragons",
+    "power": "VILE DARKNESS"
   },
   "the-mastermind": {
-    "name": "The Mastermind"
+    "name": "The Mastermind",
+    "chapter": "resident-evil-project-w",
+    "power": "Virulent Bound"
   },
   "the-nemesis": {
-    "name": "The Nemesis"
+    "name": "The Nemesis",
+    "chapter": "resident-evil",
+    "power": "T-VIRUS"
   },
   "the-nightmare": {
-    "name": "The Nightmare"
+    "name": "The Nightmare",
+    "chapter": "a-nightmare-on-elm-street",
+    "power": "Dream Demon"
   },
   "the-nurse": {
-    "name": "The Nurse"
+    "name": "The Nurse",
+    "chapter": "the-last-breath-chapter",
+    "power": "Spencer's Last Breath"
   },
   "the-oni": {
-    "name": "The Oni"
+    "name": "The Oni",
+    "chapter": "cursed-legacy",
+    "power": "Yamaoka's Wrath"
   },
   "the-onryo": {
-    "name": "The Onryo"
+    "name": "The Onryo",
+    "chapter": "sadako-rising",
+    "power": "Deluge of Fear"
   },
   "the-pig": {
-    "name": "The Pig"
+    "name": "The Pig",
+    "chapter": "the-saw-chapter",
+    "power": "Jigsaw's Baptism"
   },
   "the-plague": {
-    "name": "The Plague"
+    "name": "The Plague",
+    "chapter": "demise-of-the-faithful",
+    "power": "Vile Purge"
   },
   "the-shape": {
-    "name": "The Shape"
+    "name": "The Shape",
+    "chapter": "the-halloween-chapter",
+    "power": "Evil Within"
   },
   "the-singularity": {
-    "name": "The Singularity"
+    "name": "The Singularity",
+    "chapter": "end-transmission",
+    "power": "Quantum Instantiation"
   },
   "the-skull-merchant": {
-    "name": "The Skull Merchant"
+    "name": "The Skull Merchant",
+    "chapter": "tools-of-torment",
+    "power": "Eyes In The Sky"
   },
   "the-slasher": {
-    "name": "The Slasher"
+    "name": "The Slasher",
+    "chapter": "jason",
+    "power": "Omnipresent Evil"
   },
   "the-spirit": {
-    "name": "The Spirit"
+    "name": "The Spirit",
+    "chapter": "shattered-bloodline",
+    "power": "Yamaoka's Haunting"
   },
   "the-terrifier": {
-    "name": "The Terrifier"
+    "name": "The Terrifier",
+    "chapter": "terrifier",
+    "power": "Bag of Toys"
   },
   "the-trapper": {
-    "name": "The Trapper"
+    "name": "The Trapper",
+    "chapter": "base-game",
+    "power": "Bear Trap"
   },
   "the-trickster": {
-    "name": "The Trickster"
+    "name": "The Trickster",
+    "chapter": "all-kill",
+    "power": "Showstopper"
   },
   "the-twins": {
-    "name": "The Twins"
+    "name": "The Twins",
+    "chapter": "a-binding-of-kin",
+    "power": "Blood Bond"
   },
   "the-unknown": {
-    "name": "The Unknown"
+    "name": "The Unknown",
+    "chapter": "all-things-wicked",
+    "power": "UVX"
   },
   "the-wraith": {
-    "name": "The Wraith"
+    "name": "The Wraith",
+    "chapter": "base-game",
+    "power": "Wailing Bell"
   },
   "the-xenomorph": {
-    "name": "The Xenomorph"
+    "name": "The Xenomorph",
+    "chapter": "alien",
+    "power": "Hidden Pursuit"
   }
 }

@@ -1,236 +1,306 @@
 {
   "a-nurse-s-calling": {
-    "name": "A Nurse's Calling"
+    "name": "A Nurse's Calling",
+    "killer": "the-nurse"
   },
   "agitation": {
-    "name": "Agitation"
+    "name": "Agitation",
+    "killer": "the-trapper"
   },
   "alien-instinct": {
-    "name": "Alien Instinct"
+    "name": "Alien Instinct",
+    "killer": "the-xenomorph"
   },
   "all-shaking-thunder": {
-    "name": "All-Shaking Thunder"
+    "name": "All-Shaking Thunder",
+    "killer": "the-houndmaster"
   },
   "awakened-awareness": {
-    "name": "Awakened Awareness"
+    "name": "Awakened Awareness",
+    "killer": "the-mastermind"
   },
   "bamboozle": {
-    "name": "Bamboozle"
+    "name": "Bamboozle",
+    "killer": "the-clown"
   },
   "barbecue-chili": {
-    "name": "Barbecue & Chili"
+    "name": "Barbecue & Chili",
+    "killer": "the-cannibal"
   },
   "batteries-included": {
-    "name": "Batteries Included"
+    "name": "Batteries Included",
+    "killer": "the-good-guy"
   },
   "beast-of-prey": {
-    "name": "Beast of Prey"
+    "name": "Beast of Prey",
+    "killer": "the-huntress"
   },
   "bitter-murmur": {
     "name": "Bitter Murmur"
   },
   "blood-echo": {
-    "name": "Blood Echo"
+    "name": "Blood Echo",
+    "killer": "the-oni"
   },
   "blood-warden": {
-    "name": "Blood Warden"
+    "name": "Blood Warden",
+    "killer": "the-nightmare"
   },
   "bloodhound": {
-    "name": "Bloodhound"
+    "name": "Bloodhound",
+    "killer": "the-wraith"
   },
   "brutal-strength": {
-    "name": "Brutal Strength"
+    "name": "Brutal Strength",
+    "killer": "the-trapper"
   },
   "call-of-brine": {
-    "name": "Call of Brine"
+    "name": "Call of Brine",
+    "killer": "the-onryo"
   },
   "celestial-witness": {
-    "name": "Celestial Witness"
+    "name": "Celestial Witness",
+    "killer": "the-judgement"
   },
   "corrupt-intervention": {
-    "name": "Corrupt Intervention"
+    "name": "Corrupt Intervention",
+    "killer": "the-plague"
   },
   "coulrophobia": {
-    "name": "Coulrophobia"
+    "name": "Coulrophobia",
+    "killer": "the-clown"
   },
   "coup-de-grace": {
-    "name": "Coup de Grace"
+    "name": "Coup de Grace",
+    "killer": "the-twins"
   },
   "cruel-limits": {
-    "name": "Cruel Limits"
+    "name": "Cruel Limits",
+    "killer": "the-demogorgon"
   },
   "cull-the-weak": {
     "name": "Cull the Weak",
     "renamed_from": {
       "slug": "dying-light",
       "name": "Dying Light"
-    }
+    },
+    "killer": "the-shape"
   },
   "dark-arrogance": {
-    "name": "Dark Arrogance"
+    "name": "Dark Arrogance",
+    "killer": "the-lich"
   },
   "dark-devotion": {
-    "name": "Dark Devotion"
+    "name": "Dark Devotion",
+    "killer": "the-plague"
   },
   "darkness-revealed": {
-    "name": "Darkness Revealed"
+    "name": "Darkness Revealed",
+    "killer": "the-dredge"
   },
   "dead-man-s-switch": {
-    "name": "Dead Man's Switch"
+    "name": "Dead Man's Switch",
+    "killer": "the-deathslinger"
   },
   "deathbound": {
-    "name": "Deathbound"
+    "name": "Deathbound",
+    "killer": "the-executioner"
   },
   "deerstalker": {
     "name": "Deerstalker"
   },
   "discordance": {
-    "name": "Discordance"
+    "name": "Discordance",
+    "killer": "the-legion"
   },
   "dissolution": {
-    "name": "Dissolution"
+    "name": "Dissolution",
+    "killer": "the-dredge"
   },
   "distressing": {
     "name": "Distressing"
   },
   "dominance": {
-    "name": "Dominance"
+    "name": "Dominance",
+    "killer": "the-dark-lord"
   },
   "dragon-s-grip": {
-    "name": "Dragon's Grip"
+    "name": "Dragon's Grip",
+    "killer": "the-blight"
   },
   "enduring": {
-    "name": "Enduring"
+    "name": "Enduring",
+    "killer": "the-hillbilly"
   },
   "eruption": {
-    "name": "Eruption"
+    "name": "Eruption",
+    "killer": "the-nemesis"
   },
   "fire-up": {
-    "name": "Fire Up"
+    "name": "Fire Up",
+    "killer": "the-nightmare"
   },
   "forced-hesitation": {
-    "name": "Forced Hesitation"
+    "name": "Forced Hesitation",
+    "killer": "the-singularity"
   },
   "forced-penance": {
-    "name": "Forced Penance"
+    "name": "Forced Penance",
+    "killer": "the-executioner"
   },
   "forever-entwined": {
-    "name": "Forever Entwined"
+    "name": "Forever Entwined",
+    "killer": "the-ghoul"
   },
   "franklin-s-demise": {
-    "name": "Franklin's Demise"
+    "name": "Franklin's Demise",
+    "killer": "the-cannibal"
   },
   "friends-til-the-end": {
-    "name": "Friends 'til the End"
+    "name": "Friends 'til the End",
+    "killer": "the-good-guy"
   },
   "funny-business": {
-    "name": "Funny Business"
+    "name": "Funny Business",
+    "killer": "the-terrifier"
   },
   "furtive-chase": {
-    "name": "Furtive Chase"
+    "name": "Furtive Chase",
+    "killer": "the-ghost-face"
   },
   "game-afoot": {
-    "name": "Game Afoot"
+    "name": "Game Afoot",
+    "killer": "the-skull-merchant"
   },
   "gearhead": {
-    "name": "Gearhead"
+    "name": "Gearhead",
+    "killer": "the-deathslinger"
   },
   "genetic-limits": {
-    "name": "Genetic Limits"
+    "name": "Genetic Limits",
+    "killer": "the-singularity"
   },
   "grim-embrace": {
-    "name": "Grim Embrace"
+    "name": "Grim Embrace",
+    "killer": "the-artist"
   },
   "haywire": {
-    "name": "Haywire"
+    "name": "Haywire",
+    "killer": "the-animatronic"
   },
   "help-wanted": {
-    "name": "Help Wanted"
+    "name": "Help Wanted",
+    "killer": "the-animatronic"
   },
   "hex-blood-favor": {
-    "name": "Hex: Blood Favor"
+    "name": "Hex: Blood Favor",
+    "killer": "the-blight"
   },
   "hex-crowd-control": {
-    "name": "Hex: Crowd Control"
+    "name": "Hex: Crowd Control",
+    "killer": "the-trickster"
   },
   "hex-devour-hope": {
-    "name": "Hex: Devour Hope"
+    "name": "Hex: Devour Hope",
+    "killer": "the-hag"
   },
   "hex-face-the-darkness": {
-    "name": "Hex: Face the Darkness"
+    "name": "Hex: Face the Darkness",
+    "killer": "the-knight"
   },
   "hex-fortune-s-fool": {
     "name": "Hex: Fortune's Fool",
     "renamed_from": {
       "slug": "hex-plaything",
       "name": "Hex: Plaything"
-    }
+    },
+    "killer": "the-cenobite"
   },
   "hex-haunted-grounds": {
-    "name": "Hex: Haunted Grounds"
+    "name": "Hex: Haunted Grounds",
+    "killer": "the-spirit"
   },
   "hex-hive-mind": {
-    "name": "Hex: Hive Mind"
+    "name": "Hex: Hive Mind",
+    "killer": "the-first"
   },
   "hex-huntress-lullaby": {
-    "name": "Hex: Huntress Lullaby"
+    "name": "Hex: Huntress Lullaby",
+    "killer": "the-huntress"
   },
   "hex-no-one-escapes-death": {
     "name": "Hex: No one Escapes Death"
   },
   "hex-nothing-but-misery": {
-    "name": "Hex: Nothing but Misery"
+    "name": "Hex: Nothing but Misery",
+    "killer": "the-ghoul"
   },
   "hex-overture-of-doom": {
-    "name": "Hex: Overture of Doom"
+    "name": "Hex: Overture of Doom",
+    "killer": "the-krasue"
   },
   "hex-pentimento": {
-    "name": "Hex: Pentimento"
+    "name": "Hex: Pentimento",
+    "killer": "the-artist"
   },
   "hex-retribution": {
-    "name": "Hex: Retribution"
+    "name": "Hex: Retribution",
+    "killer": "the-deathslinger"
   },
   "hex-ruin": {
-    "name": "Hex: Ruin"
+    "name": "Hex: Ruin",
+    "killer": "the-hag"
   },
   "hex-scared-to-death": {
-    "name": "Hex: Scared To Death"
+    "name": "Hex: Scared To Death",
+    "killer": "the-slasher"
   },
   "hex-the-third-seal": {
-    "name": "Hex: The Third Seal"
+    "name": "Hex: The Third Seal",
+    "killer": "the-hag"
   },
   "hex-thrill-of-the-hunt": {
     "name": "Hex: Thrill of the Hunt"
   },
   "hex-two-can-play": {
-    "name": "Hex: Two can Play"
+    "name": "Hex: Two can Play",
+    "killer": "the-good-guy"
   },
   "hex-under-your-thumb": {
-    "name": "Hex: Under Your Thumb"
+    "name": "Hex: Under Your Thumb",
+    "killer": "the-judgement"
   },
   "hex-undying": {
-    "name": "Hex: Undying"
+    "name": "Hex: Undying",
+    "killer": "the-blight"
   },
   "hex-wretched-fate": {
-    "name": "Hex: Wretched Fate"
+    "name": "Hex: Wretched Fate",
+    "killer": "the-dark-lord"
   },
   "hoarder": {
-    "name": "Hoarder"
+    "name": "Hoarder",
+    "killer": "the-twins"
   },
   "hubris": {
-    "name": "Hubris"
+    "name": "Hubris",
+    "killer": "the-knight"
   },
   "human-greed": {
-    "name": "Human Greed"
+    "name": "Human Greed",
+    "killer": "the-dark-lord"
   },
   "hysteria": {
-    "name": "Hysteria"
+    "name": "Hysteria",
+    "killer": "the-nemesis"
   },
   "i-m-all-ears": {
-    "name": "I'm All Ears"
+    "name": "I'm All Ears",
+    "killer": "the-ghost-face"
   },
   "infectious-fright": {
-    "name": "Infectious Fright"
+    "name": "Infectious Fright",
+    "killer": "the-plague"
   },
   "insidious": {
     "name": "Insidious"
@@ -239,155 +309,198 @@
     "name": "Iron Grasp"
   },
   "iron-maiden": {
-    "name": "Iron Maiden"
+    "name": "Iron Maiden",
+    "killer": "the-legion"
   },
   "keep-them-waiting": {
     "name": "Keep Them Waiting",
     "renamed_from": {
       "slug": "save-the-best-for-last",
       "name": "Save the Best for Last"
-    }
+    },
+    "killer": "the-shape"
   },
   "kill-spree": {
-    "name": "Kill Spree"
+    "name": "Kill Spree",
+    "killer": "the-terrifier"
   },
   "knockout": {
-    "name": "Knockout"
+    "name": "Knockout",
+    "killer": "the-cannibal"
   },
   "languid-touch": {
-    "name": "Languid Touch"
+    "name": "Languid Touch",
+    "killer": "the-lich"
   },
   "laughingstock": {
-    "name": "Laughingstock"
+    "name": "Laughingstock",
+    "killer": "the-terrifier"
   },
   "lay-waste": {
-    "name": "Lay Waste"
+    "name": "Lay Waste",
+    "killer": "the-judgement"
   },
   "lethal-pursuer": {
-    "name": "Lethal Pursuer"
+    "name": "Lethal Pursuer",
+    "killer": "the-nemesis"
   },
   "leverage": {
-    "name": "Leverage"
+    "name": "Leverage",
+    "killer": "the-skull-merchant"
   },
   "lightborn": {
-    "name": "Lightborn"
+    "name": "Lightborn",
+    "killer": "the-hillbilly"
   },
   "machine-learning": {
-    "name": "Machine Learning"
+    "name": "Machine Learning",
+    "killer": "the-singularity"
   },
   "mad-grit": {
-    "name": "Mad Grit"
+    "name": "Mad Grit",
+    "killer": "the-legion"
   },
   "make-your-choice": {
-    "name": "Make Your Choice"
+    "name": "Make Your Choice",
+    "killer": "the-pig"
   },
   "merciless-storm": {
-    "name": "Merciless Storm"
+    "name": "Merciless Storm",
+    "killer": "the-onryo"
   },
   "mindbreaker": {
-    "name": "Mindbreaker"
+    "name": "Mindbreaker",
+    "killer": "the-demogorgon"
   },
   "monitor-and-abuse": {
-    "name": "Monitor and Abuse"
+    "name": "Monitor and Abuse",
+    "killer": "the-doctor"
   },
   "nemesis": {
-    "name": "Nemesis"
+    "name": "Nemesis",
+    "killer": "the-oni"
   },
   "no-holds-barred": {
     "name": "No Holds Barred",
     "renamed_from": {
       "slug": "deadlock",
       "name": "Deadlock"
-    }
+    },
+    "killer": "the-cenobite"
   },
   "no-quarter": {
-    "name": "No Quarter"
+    "name": "No Quarter",
+    "killer": "the-houndmaster"
   },
   "no-way-out": {
-    "name": "No Way Out"
+    "name": "No Way Out",
+    "killer": "the-trickster"
   },
   "none-are-free": {
-    "name": "None Are Free"
+    "name": "None Are Free",
+    "killer": "the-ghoul"
   },
   "nowhere-to-hide": {
-    "name": "Nowhere to Hide"
+    "name": "Nowhere to Hide",
+    "killer": "the-knight"
   },
   "oppression": {
-    "name": "Oppression"
+    "name": "Oppression",
+    "killer": "the-twins"
   },
   "overcharge": {
-    "name": "Overcharge"
+    "name": "Overcharge",
+    "killer": "the-doctor"
   },
   "overwhelming-presence": {
-    "name": "Overwhelming Presence"
+    "name": "Overwhelming Presence",
+    "killer": "the-doctor"
   },
   "phantom-fear": {
-    "name": "Phantom Fear"
+    "name": "Phantom Fear",
+    "killer": "the-animatronic"
   },
   "pop-goes-the-weasel": {
-    "name": "Pop Goes the Weasel"
+    "name": "Pop Goes the Weasel",
+    "killer": "the-clown"
   },
   "predator": {
-    "name": "Predator"
+    "name": "Predator",
+    "killer": "the-wraith"
   },
   "rampage": {
-    "name": "Rampage"
+    "name": "Rampage",
+    "killer": "the-slasher"
   },
   "rancor": {
-    "name": "Rancor"
+    "name": "Rancor",
+    "killer": "the-spirit"
   },
   "rapid-brutality": {
-    "name": "Rapid Brutality"
+    "name": "Rapid Brutality",
+    "killer": "the-xenomorph"
   },
   "ravenous": {
-    "name": "Ravenous"
+    "name": "Ravenous",
+    "killer": "the-krasue"
   },
   "remember-me": {
-    "name": "Remember Me"
+    "name": "Remember Me",
+    "killer": "the-nightmare"
   },
   "scourge-hook-floods-of-rage": {
-    "name": "Scourge Hook: Floods of Rage"
+    "name": "Scourge Hook: Floods of Rage",
+    "killer": "the-onryo"
   },
   "scourge-hook-hangman-s-trick": {
-    "name": "Scourge Hook: Hangman's Trick"
+    "name": "Scourge Hook: Hangman's Trick",
+    "killer": "the-pig"
   },
   "scourge-hook-jagged-compass": {
-    "name": "Scourge Hook: Jagged Compass"
+    "name": "Scourge Hook: Jagged Compass",
+    "killer": "the-houndmaster"
   },
   "scourge-hook-monstrous-shrine": {
     "name": "Scourge Hook: Monstrous Shrine"
   },
   "scourge-hook-pain-resonance": {
-    "name": "Scourge Hook: Pain Resonance"
+    "name": "Scourge Hook: Pain Resonance",
+    "killer": "the-artist"
   },
   "scourge-hook-weeping-wounds": {
     "name": "Scourge Hook: Weeping Wounds",
     "renamed_from": {
       "slug": "scourge-hook-gift-of-pain",
       "name": "Scourge Hook: Gift of Pain"
-    }
+    },
+    "killer": "the-cenobite"
   },
   "secret-project": {
-    "name": "Secret Project"
+    "name": "Secret Project",
+    "killer": "the-first"
   },
   "see-how-they-run": {
     "name": "See How They Run",
     "renamed_from": {
       "slug": "play-with-your-food",
       "name": "Play with Your Food"
-    }
+    },
+    "killer": "the-shape"
   },
   "septic-touch": {
-    "name": "Septic Touch"
+    "name": "Septic Touch",
+    "killer": "the-dredge"
   },
   "shadowborn": {
-    "name": "Shadowborn"
+    "name": "Shadowborn",
+    "killer": "the-wraith"
   },
   "shattered-hope": {
     "name": "Shattered Hope"
   },
   "silent-shadow": {
-    "name": "Silent Shadow"
+    "name": "Silent Shadow",
+    "killer": "the-slasher"
   },
   "sloppy-butcher": {
     "name": "Sloppy Butcher"
@@ -396,75 +509,97 @@
     "name": "Spies from the Shadows"
   },
   "spirit-fury": {
-    "name": "Spirit Fury"
+    "name": "Spirit Fury",
+    "killer": "the-spirit"
   },
   "starstruck": {
-    "name": "Starstruck"
+    "name": "Starstruck",
+    "killer": "the-trickster"
   },
   "stridor": {
-    "name": "Stridor"
+    "name": "Stridor",
+    "killer": "the-nurse"
   },
   "superior-anatomy": {
-    "name": "Superior Anatomy"
+    "name": "Superior Anatomy",
+    "killer": "the-mastermind"
   },
   "surge": {
-    "name": "Surge"
+    "name": "Surge",
+    "killer": "the-demogorgon"
   },
   "surveillance": {
-    "name": "Surveillance"
+    "name": "Surveillance",
+    "killer": "the-pig"
   },
   "terminus": {
-    "name": "Terminus"
+    "name": "Terminus",
+    "killer": "the-mastermind"
   },
   "territorial-imperative": {
-    "name": "Territorial Imperative"
+    "name": "Territorial Imperative",
+    "killer": "the-huntress"
   },
   "thanatophobia": {
-    "name": "Thanatophobia"
+    "name": "Thanatophobia",
+    "killer": "the-nurse"
   },
   "thrilling-tremors": {
-    "name": "Thrilling Tremors"
+    "name": "Thrilling Tremors",
+    "killer": "the-ghost-face"
   },
   "thwack": {
-    "name": "THWACK!"
+    "name": "THWACK!",
+    "killer": "the-skull-merchant"
   },
   "tinkerer": {
-    "name": "Tinkerer"
+    "name": "Tinkerer",
+    "killer": "the-hillbilly"
   },
   "trail-of-torment": {
-    "name": "Trail of Torment"
+    "name": "Trail of Torment",
+    "killer": "the-executioner"
   },
   "turn-back-the-clock": {
-    "name": "Turn Back the Clock"
+    "name": "Turn Back the Clock",
+    "killer": "the-first"
   },
   "ultimate-weapon": {
-    "name": "Ultimate Weapon"
+    "name": "Ultimate Weapon",
+    "killer": "the-xenomorph"
   },
   "unbound": {
-    "name": "Unbound"
+    "name": "Unbound",
+    "killer": "the-unknown"
   },
   "undone": {
-    "name": "Undone"
+    "name": "Undone",
+    "killer": "the-unknown"
   },
   "unforeseen": {
-    "name": "Unforeseen"
+    "name": "Unforeseen",
+    "killer": "the-unknown"
   },
   "unnerving-presence": {
-    "name": "Unnerving Presence"
+    "name": "Unnerving Presence",
+    "killer": "the-trapper"
   },
   "unrelenting": {
     "name": "Unrelenting"
   },
   "wandering-eye": {
-    "name": "Wandering Eye"
+    "name": "Wandering Eye",
+    "killer": "the-krasue"
   },
   "weave-attunement": {
-    "name": "Weave Attunement"
+    "name": "Weave Attunement",
+    "killer": "the-lich"
   },
   "whispers": {
     "name": "Whispers"
   },
   "zanshin-tactics": {
-    "name": "Zanshin Tactics"
+    "name": "Zanshin Tactics",
+    "killer": "the-oni"
   }
 }
