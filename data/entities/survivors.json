@@ -1,158 +1,222 @@
 {
   "ace-visconti": {
-    "name": "Ace Visconti"
+    "name": "Ace Visconti",
+    "chapter": "of-flesh-and-mud"
   },
   "ada-wong": {
-    "name": "Ada Wong"
+    "name": "Ada Wong",
+    "chapter": "resident-evil-project-w"
   },
   "adam-francis": {
-    "name": "Adam Francis"
+    "name": "Adam Francis",
+    "chapter": "shattered-bloodline"
   },
   "aestri-yazar": {
-    "name": "Aestri Yazar"
+    "name": "Aestri Yazar",
+    "chapter": "dungeons-dragons"
+  },
+  "alan-wake": {
+    "name": "Alan Wake",
+    "chapter": "alan-wake"
   },
   "ashley-j-williams": {
-    "name": "Ashley J. Williams"
+    "name": "Ashley J. Williams",
+    "chapter": "ash-vs-evil-dead"
   },
   "aurora-stardotter": {
-    "name": "Aurora Stardotter"
+    "name": "Aurora Stardotter",
+    "chapter": "chorus-of-sin"
   },
   "cheryl-mason": {
-    "name": "Cheryl Mason"
+    "name": "Cheryl Mason",
+    "chapter": "silent-hill"
   },
   "claudette-morel": {
-    "name": "Claudette Morel"
+    "name": "Claudette Morel",
+    "chapter": "base-game"
   },
   "david-king": {
-    "name": "David King"
+    "name": "David King",
+    "chapter": "a-lullaby-for-the-dark"
   },
   "david-tapp": {
-    "name": "David Tapp"
+    "name": "David Tapp",
+    "chapter": "the-saw-chapter"
   },
   "dustin-henderson": {
-    "name": "Dustin Henderson"
+    "name": "Dustin Henderson",
+    "chapter": "stranger-things-chapter-2"
   },
   "dwight-fairfield": {
-    "name": "Dwight Fairfield"
+    "name": "Dwight Fairfield",
+    "chapter": "base-game"
   },
   "eleven": {
-    "name": "Eleven"
+    "name": "Eleven",
+    "chapter": "stranger-things-chapter-2"
   },
   "ellen-ripley": {
-    "name": "Ellen Ripley"
+    "name": "Ellen Ripley",
+    "chapter": "alien"
   },
   "elodie-rakoto": {
-    "name": "Élodie Rakoto"
+    "name": "Élodie Rakoto",
+    "chapter": "a-binding-of-kin"
   },
   "felix-richter": {
-    "name": "Felix Richter"
+    "name": "Felix Richter",
+    "chapter": "descend-beyond"
   },
   "feng-min": {
-    "name": "Feng Min"
+    "name": "Feng Min",
+    "chapter": "spark-of-madness"
   },
   "gabriel-soma": {
-    "name": "Gabriel Soma"
+    "name": "Gabriel Soma",
+    "chapter": "end-transmission"
   },
   "haddie-kaur": {
-    "name": "Haddie Kaur"
+    "name": "Haddie Kaur",
+    "chapter": "roots-of-dread"
   },
   "jake-park": {
-    "name": "Jake Park"
+    "name": "Jake Park",
+    "chapter": "base-game"
   },
   "jane-romero": {
-    "name": "Jane Romero"
+    "name": "Jane Romero",
+    "chapter": "demise-of-the-faithful"
   },
   "jeff-johansen": {
-    "name": "Jeff Johansen"
+    "name": "Jeff Johansen",
+    "chapter": "darkness-among-us"
   },
   "jill-valentine": {
-    "name": "Jill Valentine"
+    "name": "Jill Valentine",
+    "chapter": "resident-evil"
   },
   "jonah-vasquez": {
-    "name": "Jonah Vasquez"
+    "name": "Jonah Vasquez",
+    "chapter": "portrait-of-a-murder"
   },
   "kate-denson": {
-    "name": "Kate Denson"
+    "name": "Kate Denson",
+    "chapter": "curtain-call"
   },
   "kwon-tae-young": {
-    "name": "Kwon Tae-young"
+    "name": "Kwon Tae-young",
+    "chapter": "all-kill-comeback"
   },
   "lara-croft": {
-    "name": "Lara Croft"
+    "name": "Lara Croft",
+    "chapter": "tomb-raider"
   },
   "laurie-strode": {
-    "name": "Laurie Strode"
+    "name": "Laurie Strode",
+    "chapter": "the-halloween-chapter"
   },
   "leon-s-kennedy": {
-    "name": "Leon S. Kennedy"
+    "name": "Leon S. Kennedy",
+    "chapter": "resident-evil"
   },
   "meg-thomas": {
-    "name": "Meg Thomas"
+    "name": "Meg Thomas",
+    "chapter": "base-game"
   },
   "michonne-grimes": {
-    "name": "Michonne Grimes"
+    "name": "Michonne Grimes",
+    "chapter": "the-walking-dead"
   },
   "mikaela-reid": {
-    "name": "Mikaela Reid"
+    "name": "Mikaela Reid",
+    "chapter": "hour-of-the-witch"
   },
   "nancy-wheeler": {
-    "name": "Nancy Wheeler"
+    "name": "Nancy Wheeler",
+    "chapter": "stranger-things"
   },
   "nea-karlsson": {
-    "name": "Nea Karlsson"
+    "name": "Nea Karlsson",
+    "chapter": "base-game"
+  },
+  "nicolas-cage": {
+    "name": "Nicolas Cage",
+    "chapter": "nicolas-cage"
   },
   "orela-rose": {
-    "name": "Orela Rose"
+    "name": "Orela Rose",
+    "chapter": "steady-pulse"
   },
   "quentin-smith": {
-    "name": "Quentin Smith"
+    "name": "Quentin Smith",
+    "chapter": "a-nightmare-on-elm-street"
   },
   "rebecca-chambers": {
-    "name": "Rebecca Chambers"
+    "name": "Rebecca Chambers",
+    "chapter": "resident-evil-project-w"
   },
   "renato-lyra": {
-    "name": "Renato Lyra"
+    "name": "Renato Lyra",
+    "chapter": "tools-of-torment"
   },
   "rick-grimes": {
-    "name": "Rick Grimes"
+    "name": "Rick Grimes",
+    "chapter": "the-walking-dead"
   },
   "sable-ward": {
-    "name": "Sable Ward"
+    "name": "Sable Ward",
+    "chapter": "all-things-wicked"
+  },
+  "shane-wiigwaas": {
+    "name": "Shane Wiigwaas",
+    "chapter": "the-life-road"
   },
   "sienna-shaw": {
-    "name": "Sienna Shaw"
+    "name": "Sienna Shaw",
+    "chapter": "terrifier"
   },
   "steve-harrington": {
-    "name": "Steve Harrington"
+    "name": "Steve Harrington",
+    "chapter": "stranger-things"
   },
   "taurie-cain": {
-    "name": "Taurie Cain"
+    "name": "Taurie Cain",
+    "chapter": "doomed-course"
   },
   "thalita-lyra": {
-    "name": "Thalita Lyra"
+    "name": "Thalita Lyra",
+    "chapter": "tools-of-torment"
   },
   "trevor-belmont": {
-    "name": "Trevor Belmont"
+    "name": "Trevor Belmont",
+    "chapter": "castlevania"
   },
   "vee-boonyasak": {
-    "name": "Vee Boonyasak"
+    "name": "Vee Boonyasak",
+    "chapter": "sinister-grace"
   },
   "vittorio-toscano": {
-    "name": "Vittorio Toscano"
+    "name": "Vittorio Toscano",
+    "chapter": "forged-in-fog"
   },
   "william-bill-overbeck": {
-    "name": "William \"Bill\" Overbeck"
+    "name": "William \"Bill\" Overbeck",
+    "chapter": "left-behind"
   },
   "yoichi-asakawa": {
-    "name": "Yoichi Asakawa"
+    "name": "Yoichi Asakawa",
+    "chapter": "sadako-rising"
   },
   "yui-kimura": {
-    "name": "Yui Kimura"
+    "name": "Yui Kimura",
+    "chapter": "cursed-legacy"
   },
   "yun-jin-lee": {
-    "name": "Yun-Jin Lee"
+    "name": "Yun-Jin Lee",
+    "chapter": "all-kill"
   },
   "zarina-kassir": {
-    "name": "Zarina Kassir"
+    "name": "Zarina Kassir",
+    "chapter": "chains-of-hate"
   }
 }

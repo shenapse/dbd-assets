@@ -25,6 +25,16 @@ for k, v in ent["addons-power"].items():
 for k, v in ent["addons-item"].items():
     if k.split("/")[0] != v["item"] or v["item"] not in ent["items"]: errors.append(f"addons-item: bad parent {k}")
 
+# character links: every killer and survivor has a chapter; every killer has a power; perk owners exist
+for n in ("killers", "survivors"):
+    for k, v in ent[n].items():
+        if v.get("chapter") not in ent["chapters"]: errors.append(f"{n}: {k}: missing or unknown chapter {v.get('chapter')!r}")
+for k, v in ent["killers"].items():
+    if not isinstance(v.get("power"), str) or not v["power"].strip(): errors.append(f"killers: {k}: missing/blank power")
+for side in ("killer", "survivor"):
+    for k, v in ent[f"perks-{side}"].items():
+        if side in v and v[side] not in ent[f"{side}s"]: errors.append(f"perks-{side}: {k}: unknown {side} {v[side]!r}")
+
 # outfits: <character>/<leaf>, parent field matches prefix and exists; optional fields well-formed
 OUTFIT_RARITIES = {"common", "uncommon", "rare", "very-rare", "ultra-rare", "teachable", "legendary", "special-event",
                    "artifact", "limited", "ascended", "visceral"}
@@ -47,7 +57,7 @@ for side, parents in (("killer", ent["killers"]), ("survivor", ent["survivors"])
             if not nonempty(pn): errors.append(f"{n}: {k}: blank piece name in slot {slot!r}")
 
 # i18n / aliases keys
-valid = dict(ent); valid["item-variants"] = {f"{t}/{v}": 1 for t, i in ent["items"].items() for v in i["variants"]}
+valid = dict(ent); valid["powers"] = ent["killers"]; valid["item-variants"] = {f"{t}/{v}": 1 for t, i in ent["items"].items() for v in i["variants"]}
 for f in glob.glob(f"{ROOT}/data/i18n/*/*.json"):
     n = os.path.basename(f)[:-5]
     for k in json.load(open(f, encoding="utf-8")):

@@ -50,7 +50,14 @@ and the [10.3.0 patch notes for Hartshorne Mall](https://support.deadbydaylight.
 
 Map artwork import sources, dimensions, and SHA-256 checksums are recorded in `docs/map-image-sources.json`.
 
-Translations: `data/i18n/<lang>/<type>.json`, keyed by the same slugs (`item-variants` keyed `<item>/<variant>`).
+Character links: every killer and survivor has a `chapter` (slug from `chapters.json`; `base-game` for the launch roster),
+and every killer has a `power` (English name). Character perks carry `killer` or `survivor` (parent slug); general perks
+have neither. Links, power names and the translations added with them come from the
+[DBD Playerstats API](https://dbd.tricky.lol/api) (10.3.2, fetched 2026-12-24), matched by game ID across locales. The API gives no pack for The Nurse or Bill; they are assigned by hand to
+`the-last-breath-chapter` and `left-behind`.
+
+Translations: `data/i18n/<lang>/<type>.json`, keyed by the same slugs (`item-variants` keyed `<item>/<variant>`,
+`powers` keyed by killer slug).
 Aliases/abbreviations: `data/aliases/<type>.json` (currently `killers`, `maps`, `perks-killer`, `perks-survivor`), keyed by slug:
 `{"<slug>": {"aliases": [...], "abbreviations": [...]}}` (either field optional). `abbreviations` are short capitalised tokens
 without spaces (`DS`, `CoH`); everything else (`Pebble`) is an `aliases` entry. Do not list a perk's own `name` or `renamed_from.name`

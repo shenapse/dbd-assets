@@ -1053,6 +1053,92 @@
       "torso": "Unwavering Will (Aestri)"
     }
   },
+  "alan-wake/alan-wake": {
+    "survivor": "alan-wake",
+    "name": "Alan Wake",
+    "rarity": "common",
+    "pieces": {
+      "head": "Alan Wake",
+      "legs": "Oxford Shoes",
+      "torso": "Brown Suit"
+    }
+  },
+  "alan-wake/alan-wake-classic": {
+    "survivor": "alan-wake",
+    "name": "Alan Wake Classic",
+    "collection": "Alan Wake Collection",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Battered Temple",
+      "legs": "Pre-Washed Jeans",
+      "torso": "Blazer Hoodie"
+    }
+  },
+  "alan-wake/bloody-alan-wake": {
+    "survivor": "alan-wake",
+    "name": "Bloody Alan Wake",
+    "rarity": "rare",
+    "pieces": {
+      "head": "Bloody Alan Wake",
+      "legs": "Splattered Oxford Shoes",
+      "torso": "Blood-Soaked Brown Suit"
+    }
+  },
+  "alan-wake/bright-falls": {
+    "survivor": "alan-wake",
+    "name": "Bright Falls",
+    "collection": "Alan Wake Collection",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Haunted Eyes",
+      "legs": "Borrowed Jeans",
+      "torso": "Gray Plaid"
+    }
+  },
+  "alan-wake/darker-side": {
+    "survivor": "alan-wake",
+    "name": "Darker Side",
+    "collection": "Inner Struggle",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Dead Eyes",
+      "legs": "Imposter's Jeans",
+      "torso": "Kalevala Knights Jacket"
+    }
+  },
+  "alan-wake/darker-side-deep-rift": {
+    "survivor": "alan-wake",
+    "name": "Darker Side (Deep Rift)",
+    "collection": "Deep Rift",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Dead Eyes (Deep Rift)",
+      "legs": "Imposter's Jeans (Deep Rift)",
+      "torso": "Kalevala Knights Jacket (Deep Rift)"
+    }
+  },
+  "alan-wake/rose-marigold": {
+    "survivor": "alan-wake",
+    "name": "Rose Marigold",
+    "collection": "Alan Wake Collection",
+    "rarity": "legendary",
+    "pieces": {
+      "head": "Lost In Thought",
+      "legs": "Comfy Pumps",
+      "torso": "Waitress Uniform"
+    }
+  },
+  "alan-wake/saga-anderson": {
+    "survivor": "alan-wake",
+    "name": "Saga Anderson",
+    "collection": "Alan Wake Collection",
+    "rarity": "legendary",
+    "pieces": {
+      "head": "Mind Place",
+      "legs": "Intuitive Investigator",
+      "torso": "FBI Windbreaker"
+    }
+  },
   "ashley-j-williams/ash-williams": {
     "survivor": "ashley-j-williams",
     "name": "Ash Williams",
@@ -9511,6 +9597,147 @@
       "torso": "Go-Getter Vest"
     }
   },
+  "nicolas-cage/bloody-nicolas-cage": {
+    "survivor": "nicolas-cage",
+    "name": "Bloody Nicolas Cage",
+    "rarity": "rare",
+    "pieces": {
+      "head": "Bloody Nicolas",
+      "legs": "Grungy Trousers",
+      "torso": "Grimy Jacket"
+    }
+  },
+  "nicolas-cage/final-showdown": {
+    "survivor": "nicolas-cage",
+    "name": "Final Showdown",
+    "collection": "Nicolas Cage Essentials",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Distinguished Beard",
+      "legs": "Ripped and Rugged",
+      "torso": "Now or Never"
+    }
+  },
+  "nicolas-cage/gorgon-drip": {
+    "survivor": "nicolas-cage",
+    "name": "Gorgon Drip",
+    "collection": "Nicolas Cage Essentials",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Slicked Back",
+      "legs": "Designer Leather Pants",
+      "torso": "Snakey Jacket"
+    }
+  },
+  "nicolas-cage/kaiju-fighter": {
+    "survivor": "nicolas-cage",
+    "name": "Kaiju Fighter",
+    "collection": "Nicolas Cage Essentials",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Big Bed-Head",
+      "legs": "Denim Capris",
+      "torso": "Beaten-Up Shirt"
+    }
+  },
+  "nicolas-cage/masquerade-actor": {
+    "survivor": "nicolas-cage",
+    "name": "Masquerade Actor",
+    "collection": "Twisted Masquerade",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Nicolas' Mask",
+      "legs": "Scaly Tuxedo Pants",
+      "torso": "Twisted Sequin Blazer"
+    }
+  },
+  "nicolas-cage/nicolas-cage": {
+    "survivor": "nicolas-cage",
+    "name": "Nicolas Cage",
+    "rarity": "common",
+    "pieces": {
+      "head": "Nicolas Cage",
+      "legs": "Fine Trousers",
+      "torso": "Lounge Jacket"
+    }
+  },
+  "nicolas-cage/night-out": {
+    "survivor": "nicolas-cage",
+    "name": "Night Out",
+    "collection": "Nicolas Cage Essentials",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Suave Romantic",
+      "legs": "Dancing Shoes",
+      "torso": "Shimmering Tux"
+    }
+  },
+  "nicolas-cage/party-animal": {
+    "survivor": "nicolas-cage",
+    "name": "Party Animal",
+    "collection": "Nicolas Cage Essentials",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Overgrown Hair",
+      "legs": "Snazzy Pants",
+      "torso": "Pink Coat"
+    }
+  },
+  "nicolas-cage/quiet-holidays": {
+    "survivor": "nicolas-cage",
+    "name": "Quiet Holidays",
+    "collection": "Nicolas Cage Essentials",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Aviator Sunglasses",
+      "legs": "White Jeans",
+      "torso": "Winter Jacket"
+    }
+  },
+  "nicolas-cage/sunset-racer": {
+    "survivor": "nicolas-cage",
+    "name": "Sunset Racer",
+    "collection": "Nicolas Cage Essentials",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Trimmed Beard",
+      "legs": "Ripped Jeans",
+      "torso": "Golden Jacket"
+    }
+  },
+  "nicolas-cage/tough-guy": {
+    "survivor": "nicolas-cage",
+    "name": "Tough Guy",
+    "collection": "Nicolas Cage Essentials",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Rugged Goatee",
+      "legs": "Tattered Pants",
+      "torso": "Studded Leather Jacket"
+    }
+  },
+  "nicolas-cage/tough-guy-deep-rift": {
+    "survivor": "nicolas-cage",
+    "name": "Tough Guy (Deep Rift)",
+    "collection": "Deep Rift",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Rugged Goatee (Deep Rift)",
+      "legs": "Tattered Pants (Deep Rift)",
+      "torso": "Studded Leather Jacket (Deep Rift)"
+    }
+  },
+  "nicolas-cage/tragic-hero": {
+    "survivor": "nicolas-cage",
+    "name": "Tragic Hero",
+    "collection": "HALLOWED BLIGHT",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Period Chops",
+      "legs": "Serum-Doused Trousers",
+      "torso": "Spattered Overcoat"
+    }
+  },
   "orela-rose/bank-meeting": {
     "survivor": "orela-rose",
     "name": "Bank Meeting",
@@ -10522,6 +10749,167 @@
       "head": "Elusive Thought",
       "legs": "Hopeful Insight",
       "torso": "Ephemeral Connection"
+    }
+  },
+  "shane-wiigwaas/bloody-shane-wiigwaas": {
+    "survivor": "shane-wiigwaas",
+    "name": "Bloody Shane Wiigwaas",
+    "collection": "Shane Essentials",
+    "rarity": "rare",
+    "pieces": {
+      "head": "Blood-Specked Undercut",
+      "legs": "Spattered Biker Boots",
+      "torso": "Sanguinary Jacket"
+    }
+  },
+  "shane-wiigwaas/case-study": {
+    "survivor": "shane-wiigwaas",
+    "name": "Case Study",
+    "collection": "Autumn Fashion",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Room Reader",
+      "legs": "Paths Well Crossed",
+      "torso": "Patient Patterns"
+    }
+  },
+  "shane-wiigwaas/former-apprentice": {
+    "survivor": "shane-wiigwaas",
+    "name": "Former Apprentice",
+    "collection": "Shane Essentials",
+    "rarity": "uncommon",
+    "pieces": {
+      "head": "Mind for Planning",
+      "legs": "Parting Ways",
+      "torso": "Work with Flair"
+    }
+  },
+  "shane-wiigwaas/former-booking-agent": {
+    "survivor": "shane-wiigwaas",
+    "name": "Former Booking Agent",
+    "collection": "Shane Essentials",
+    "rarity": "uncommon",
+    "pieces": {
+      "head": "Ear for Talent",
+      "legs": "Call it a Day",
+      "torso": "Work with Style"
+    }
+  },
+  "shane-wiigwaas/former-powwow-mc": {
+    "survivor": "shane-wiigwaas",
+    "name": "Former Powwow MC",
+    "collection": "Shane Essentials",
+    "rarity": "uncommon",
+    "pieces": {
+      "head": "Eye for Action",
+      "legs": "Drift Away",
+      "torso": "Work with Swag"
+    }
+  },
+  "shane-wiigwaas/law-school-days": {
+    "survivor": "shane-wiigwaas",
+    "name": "Law School Days",
+    "collection": "Shane Essentials",
+    "rarity": "rare",
+    "pieces": {
+      "head": "Yellow Braid Wraps",
+      "legs": "Gray Joggers",
+      "torso": "Thunderbird Medallion"
+    }
+  },
+  "shane-wiigwaas/law-school-nights": {
+    "survivor": "shane-wiigwaas",
+    "name": "Law School Nights",
+    "collection": "Shane Essentials",
+    "rarity": "rare",
+    "pieces": {
+      "head": "Green Braid Wraps",
+      "legs": "Beige Joggers",
+      "torso": "Four Corners Medallion"
+    }
+  },
+  "shane-wiigwaas/ride-away": {
+    "survivor": "shane-wiigwaas",
+    "name": "Ride Away",
+    "collection": "Shane Essentials",
+    "rarity": "common",
+    "pieces": {
+      "legs": "Gasser",
+      "torso": "Sunset Jacket"
+    }
+  },
+  "shane-wiigwaas/ride-on": {
+    "survivor": "shane-wiigwaas",
+    "name": "Ride On",
+    "collection": "Shane Essentials",
+    "rarity": "common",
+    "pieces": {
+      "legs": "Kickstart",
+      "torso": "Rustic Jacket"
+    }
+  },
+  "shane-wiigwaas/ride-out": {
+    "survivor": "shane-wiigwaas",
+    "name": "Ride Out",
+    "collection": "Shane Essentials",
+    "rarity": "common",
+    "pieces": {
+      "legs": "Roadster",
+      "torso": "Night Jacket"
+    }
+  },
+  "shane-wiigwaas/ride-through": {
+    "survivor": "shane-wiigwaas",
+    "name": "Ride Through",
+    "collection": "Shane Essentials",
+    "rarity": "common",
+    "pieces": {
+      "legs": "Rev It Up",
+      "torso": "Field Jacket"
+    }
+  },
+  "shane-wiigwaas/shane-wiigwaas": {
+    "survivor": "shane-wiigwaas",
+    "name": "Shane Wiigwaas",
+    "collection": "Shane Essentials",
+    "rarity": "common",
+    "pieces": {
+      "head": "Dauntless Undercut",
+      "legs": "Classic Biker Boots",
+      "torso": "Thunderbird Jacket"
+    }
+  },
+  "shane-wiigwaas/white-woodland-regalia": {
+    "survivor": "shane-wiigwaas",
+    "name": "White Woodland Regalia",
+    "collection": "Shane Essentials",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Beige Feathered Turban",
+      "legs": "Durable Moccasins",
+      "torso": "Ornate Vest"
+    }
+  },
+  "shane-wiigwaas/woodland-regalia": {
+    "survivor": "shane-wiigwaas",
+    "name": "Woodland Regalia",
+    "collection": "Shane Essentials",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Green Feathered Turban",
+      "legs": "Traditional Moccasins",
+      "torso": "Embroidered Vest"
+    }
+  },
+  "shane-wiigwaas/zombie-esq": {
+    "survivor": "shane-wiigwaas",
+    "name": "Zombie, Esq",
+    "collection": "Tricks and Treats",
+    "rarity": "very-rare",
+    "pieces": {
+      "head": "Braaaaains",
+      "legs": "Striped Shamblers",
+      "torso": "Tattered Tracksuit"
     }
   },
   "sienna-shaw/bloody-sienna-shaw": {

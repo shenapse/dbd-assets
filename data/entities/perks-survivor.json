@@ -1,461 +1,594 @@
 {
   "a-place-for-us": {
-    "name": "A Place For Us"
+    "name": "A Place For Us",
+    "survivor": "kwon-tae-young"
   },
   "ace-in-the-hole": {
-    "name": "Ace in the Hole"
+    "name": "Ace in the Hole",
+    "survivor": "ace-visconti"
   },
   "adrenaline": {
-    "name": "Adrenaline"
+    "name": "Adrenaline",
+    "survivor": "meg-thomas"
   },
   "aftercare": {
-    "name": "Aftercare"
+    "name": "Aftercare",
+    "survivor": "jeff-johansen"
   },
   "alert": {
-    "name": "Alert"
+    "name": "Alert",
+    "survivor": "feng-min"
   },
   "any-means-necessary": {
-    "name": "Any Means Necessary"
+    "name": "Any Means Necessary",
+    "survivor": "yui-kimura"
   },
   "apocalyptic-ingenuity": {
-    "name": "Apocalyptic Ingenuity"
+    "name": "Apocalyptic Ingenuity",
+    "survivor": "rick-grimes"
   },
   "appraisal": {
-    "name": "Appraisal"
+    "name": "Appraisal",
+    "survivor": "elodie-rakoto"
   },
   "autodidact": {
-    "name": "Autodidact"
+    "name": "Autodidact",
+    "survivor": "adam-francis"
   },
   "babysitter": {
     "name": "Babysitter",
     "renamed_from": {
       "slug": "guardian",
       "name": "Guardian"
-    }
+    },
+    "survivor": "steve-harrington"
   },
   "background-player": {
-    "name": "Background Player"
+    "name": "Background Player",
+    "survivor": "renato-lyra"
   },
   "bada-bada-boom": {
-    "name": "Bada Bada Boom"
+    "name": "Bada Bada Boom",
+    "survivor": "dustin-henderson"
   },
   "balanced-landing": {
-    "name": "Balanced Landing"
+    "name": "Balanced Landing",
+    "survivor": "nea-karlsson"
   },
   "bardic-inspiration": {
-    "name": "Bardic Inspiration"
+    "name": "Bardic Inspiration",
+    "survivor": "aestri-yazar"
   },
   "best-gift-ever": {
-    "name": "Best Gift Ever"
+    "name": "Best Gift Ever",
+    "survivor": "sienna-shaw"
   },
   "better-than-new": {
-    "name": "Better than New"
+    "name": "Better than New",
+    "survivor": "rebecca-chambers"
   },
   "better-together": {
     "name": "Better Together",
     "renamed_from": {
       "slug": "situational-awareness",
       "name": "Situational Awareness"
-    }
+    },
+    "survivor": "nancy-wheeler"
   },
   "bite-the-bullet": {
-    "name": "Bite the Bullet"
+    "name": "Bite the Bullet",
+    "survivor": "leon-s-kennedy"
   },
   "blast-mine": {
-    "name": "Blast Mine"
+    "name": "Blast Mine",
+    "survivor": "jill-valentine"
   },
   "blood-pact": {
-    "name": "Blood Pact"
+    "name": "Blood Pact",
+    "survivor": "cheryl-mason"
   },
   "blood-rush": {
-    "name": "Blood Rush"
+    "name": "Blood Rush",
+    "survivor": "renato-lyra"
   },
   "boil-over": {
-    "name": "Boil Over"
+    "name": "Boil Over",
+    "survivor": "kate-denson"
   },
   "bond": {
-    "name": "Bond"
+    "name": "Bond",
+    "survivor": "dwight-fairfield"
   },
   "boon-circle-of-healing": {
-    "name": "Boon: Circle of Healing"
+    "name": "Boon: Circle of Healing",
+    "survivor": "mikaela-reid"
   },
   "boon-dark-theory": {
-    "name": "Boon: Dark Theory"
+    "name": "Boon: Dark Theory",
+    "survivor": "yoichi-asakawa"
   },
   "boon-exponential": {
-    "name": "Boon: Exponential"
+    "name": "Boon: Exponential",
+    "survivor": "jonah-vasquez"
   },
   "boon-illumination": {
-    "name": "Boon: Illumination"
+    "name": "Boon: Illumination",
+    "survivor": "alan-wake"
   },
   "boon-shadow-step": {
-    "name": "Boon: Shadow Step"
+    "name": "Boon: Shadow Step",
+    "survivor": "mikaela-reid"
   },
   "boon-steadfast": {
-    "name": "Boon: Steadfast"
+    "name": "Boon: Steadfast",
+    "survivor": "aurora-stardotter"
   },
   "borrowed-time": {
-    "name": "Borrowed Time"
+    "name": "Borrowed Time",
+    "survivor": "william-bill-overbeck"
   },
   "botany-knowledge": {
-    "name": "Botany Knowledge"
+    "name": "Botany Knowledge",
+    "survivor": "claudette-morel"
   },
   "bound-by-obsession": {
     "name": "Bound by Obsession",
     "renamed_from": {
       "slug": "object-of-obsession",
       "name": "Object of Obsession"
-    }
+    },
+    "survivor": "laurie-strode"
   },
   "breakdown": {
-    "name": "Breakdown"
+    "name": "Breakdown",
+    "survivor": "jeff-johansen"
   },
   "breakout": {
-    "name": "Breakout"
+    "name": "Breakout",
+    "survivor": "yui-kimura"
   },
   "buckle-up": {
-    "name": "Buckle Up"
+    "name": "Buckle Up",
+    "survivor": "ashley-j-williams"
   },
   "built-to-last": {
-    "name": "Built to Last"
+    "name": "Built to Last",
+    "survivor": "felix-richter"
   },
   "calm-spirit": {
-    "name": "Calm Spirit"
+    "name": "Calm Spirit",
+    "survivor": "jake-park"
   },
   "camaraderie": {
     "name": "Camaraderie",
     "renamed_from": {
       "slug": "kinship",
       "name": "Kinship"
-    }
+    },
+    "survivor": "steve-harrington"
   },
   "champion-of-light": {
-    "name": "Champion of Light"
+    "name": "Champion of Light",
+    "survivor": "alan-wake"
   },
   "change-of-plan": {
-    "name": "Change of Plan"
+    "name": "Change of Plan",
+    "survivor": "dustin-henderson"
   },
   "chemical-trap": {
-    "name": "Chemical Trap"
+    "name": "Chemical Trap",
+    "survivor": "ellen-ripley"
   },
   "clairvoyance": {
-    "name": "Clairvoyance"
+    "name": "Clairvoyance",
+    "survivor": "mikaela-reid"
   },
   "clean-break": {
-    "name": "Clean Break"
+    "name": "Clean Break",
+    "survivor": "taurie-cain"
   },
   "come-and-get-me": {
-    "name": "Come and Get Me!"
+    "name": "Come and Get Me!",
+    "survivor": "rick-grimes"
   },
   "conviction": {
-    "name": "Conviction"
+    "name": "Conviction",
+    "survivor": "michonne-grimes"
   },
   "corrective-action": {
-    "name": "Corrective Action"
+    "name": "Corrective Action",
+    "survivor": "jonah-vasquez"
   },
   "counterforce": {
-    "name": "Counterforce"
+    "name": "Counterforce",
+    "survivor": "jill-valentine"
   },
   "cross-examination": {
-    "name": "Cross-Examination"
+    "name": "Cross-Examination",
+    "survivor": "shane-wiigwaas"
   },
   "cut-loose": {
-    "name": "Cut Loose"
+    "name": "Cut Loose",
+    "survivor": "thalita-lyra"
   },
   "dance-with-me": {
-    "name": "Dance with Me"
+    "name": "Dance with Me",
+    "survivor": "kate-denson"
   },
   "dark-sense": {
     "name": "Dark Sense"
   },
   "dead-hard": {
-    "name": "Dead Hard"
+    "name": "Dead Hard",
+    "survivor": "david-king"
   },
   "deadline": {
-    "name": "Deadline"
+    "name": "Deadline",
+    "survivor": "alan-wake"
   },
   "deception": {
-    "name": "Deception"
+    "name": "Deception",
+    "survivor": "elodie-rakoto"
   },
   "deja-vu": {
     "name": "Deja Vu"
   },
   "deliverance": {
-    "name": "Deliverance"
+    "name": "Deliverance",
+    "survivor": "adam-francis"
   },
   "desperate-measures": {
-    "name": "Desperate Measures"
+    "name": "Desperate Measures",
+    "survivor": "felix-richter"
   },
   "detective-s-hunch": {
-    "name": "Detective's Hunch"
+    "name": "Detective's Hunch",
+    "survivor": "david-tapp"
   },
   "distortion": {
-    "name": "Distortion"
+    "name": "Distortion",
+    "survivor": "jeff-johansen"
   },
   "diversion": {
-    "name": "Diversion"
+    "name": "Diversion",
+    "survivor": "adam-francis"
   },
   "do-no-harm": {
-    "name": "Do No Harm"
+    "name": "Do No Harm",
+    "survivor": "orela-rose"
   },
   "down-to-the-last": {
     "name": "Down to the Last",
     "renamed_from": {
       "slug": "sole-survivor",
       "name": "Sole Survivor"
-    }
+    },
+    "survivor": "laurie-strode"
   },
   "dramaturgy": {
-    "name": "Dramaturgy"
+    "name": "Dramaturgy",
+    "survivor": "nicolas-cage"
   },
   "duty-of-care": {
-    "name": "Duty of Care"
+    "name": "Duty of Care",
+    "survivor": "orela-rose"
   },
   "empathic-connection": {
-    "name": "Empathic Connection"
+    "name": "Empathic Connection",
+    "survivor": "yoichi-asakawa"
   },
   "empathy": {
-    "name": "Empathy"
+    "name": "Empathy",
+    "survivor": "claudette-morel"
   },
   "extrasensory-perception": {
-    "name": "Extrasensory Perception"
+    "name": "Extrasensory Perception",
+    "survivor": "eleven"
   },
   "exultation": {
-    "name": "Exultation"
+    "name": "Exultation",
+    "survivor": "trevor-belmont"
   },
   "eyes-of-belmont": {
-    "name": "Eyes of Belmont"
+    "name": "Eyes of Belmont",
+    "survivor": "trevor-belmont"
   },
   "fast-track": {
-    "name": "Fast Track"
+    "name": "Fast Track",
+    "survivor": "yun-jin-lee"
   },
   "finesse": {
-    "name": "Finesse"
+    "name": "Finesse",
+    "survivor": "lara-croft"
   },
   "five-moves-ahead": {
-    "name": "Five Moves Ahead"
+    "name": "Five Moves Ahead",
+    "survivor": "kwon-tae-young"
   },
   "fixated": {
     "name": "Fixated",
     "renamed_from": {
       "slug": "self-aware",
       "name": "Self-aware"
-    }
+    },
+    "survivor": "nancy-wheeler"
   },
   "flashbang": {
-    "name": "Flashbang"
+    "name": "Flashbang",
+    "survivor": "leon-s-kennedy"
   },
   "flip-flop": {
-    "name": "Flip-Flop"
+    "name": "Flip-Flop",
+    "survivor": "ashley-j-williams"
   },
   "flow-state": {
-    "name": "Flow State"
+    "name": "Flow State",
+    "survivor": "kwon-tae-young"
   },
   "fogwise": {
-    "name": "Fogwise"
+    "name": "Fogwise",
+    "survivor": "vittorio-toscano"
   },
   "for-the-people": {
-    "name": "For the People"
+    "name": "For the People",
+    "survivor": "zarina-kassir"
   },
   "friendly-competition": {
-    "name": "Friendly Competition"
+    "name": "Friendly Competition",
+    "survivor": "thalita-lyra"
   },
   "fruits-of-your-labor": {
-    "name": "Fruits of Your Labor"
+    "name": "Fruits of Your Labor",
+    "survivor": "aurora-stardotter"
   },
   "ghost-notes": {
-    "name": "Ghost Notes"
+    "name": "Ghost Notes",
+    "survivor": "vee-boonyasak"
   },
   "hardened": {
-    "name": "Hardened"
+    "name": "Hardened",
+    "survivor": "lara-croft"
   },
   "head-on": {
-    "name": "Head On"
+    "name": "Head On",
+    "survivor": "jane-romero"
   },
   "hope": {
     "name": "Hope"
   },
   "hyperfocus": {
-    "name": "Hyperfocus"
+    "name": "Hyperfocus",
+    "survivor": "rebecca-chambers"
   },
   "inner-focus": {
-    "name": "Inner Focus"
+    "name": "Inner Focus",
+    "survivor": "haddie-kaur"
   },
   "inner-strength": {
     "name": "Inner Strength",
     "renamed_from": {
       "slug": "inner-healing",
       "name": "Inner Healing"
-    }
+    },
+    "survivor": "nancy-wheeler"
   },
   "invocation-treacherous-crows": {
-    "name": "Invocation: Treacherous Crows"
+    "name": "Invocation: Treacherous Crows",
+    "survivor": "taurie-cain"
   },
   "invocation-weaving-spiders": {
-    "name": "Invocation: Weaving Spiders"
+    "name": "Invocation: Weaving Spiders",
+    "survivor": "sable-ward"
   },
   "iron-will": {
-    "name": "Iron Will"
+    "name": "Iron Will",
+    "survivor": "jake-park"
   },
   "kindred": {
     "name": "Kindred"
   },
   "last-stand": {
-    "name": "Last Stand"
+    "name": "Last Stand",
+    "survivor": "michonne-grimes"
   },
   "leader": {
-    "name": "Leader"
+    "name": "Leader",
+    "survivor": "dwight-fairfield"
   },
   "left-behind": {
-    "name": "Left Behind"
+    "name": "Left Behind",
+    "survivor": "william-bill-overbeck"
   },
   "lend-a-hand": {
-    "name": "Lend a Hand"
+    "name": "Lend a Hand",
+    "survivor": "shane-wiigwaas"
   },
   "light-footed": {
-    "name": "Light-Footed"
+    "name": "Light-Footed",
+    "survivor": "ellen-ripley"
   },
   "lightweight": {
     "name": "Lightweight"
   },
   "lithe": {
-    "name": "Lithe"
+    "name": "Lithe",
+    "survivor": "feng-min"
   },
   "low-profile": {
-    "name": "Low Profile"
+    "name": "Low Profile",
+    "survivor": "ada-wong"
   },
   "lucky-break": {
-    "name": "Lucky Break"
+    "name": "Lucky Break",
+    "survivor": "yui-kimura"
   },
   "lucky-star": {
-    "name": "Lucky Star"
+    "name": "Lucky Star",
+    "survivor": "ellen-ripley"
   },
   "made-for-this": {
-    "name": "Made for This"
+    "name": "Made for This",
+    "survivor": "gabriel-soma"
   },
   "mettle-of-man": {
-    "name": "Mettle of Man"
+    "name": "Mettle of Man",
+    "survivor": "ashley-j-williams"
   },
   "mirrored-illusion": {
-    "name": "Mirrored Illusion"
+    "name": "Mirrored Illusion",
+    "survivor": "aestri-yazar"
   },
   "moment-of-glory": {
-    "name": "Moment of Glory"
+    "name": "Moment of Glory",
+    "survivor": "trevor-belmont"
   },
   "no-mither": {
-    "name": "No Mither"
+    "name": "No Mither",
+    "survivor": "david-king"
   },
   "no-one-left-behind": {
     "name": "No One Left Behind"
   },
   "off-the-record": {
-    "name": "Off the Record"
+    "name": "Off the Record",
+    "survivor": "zarina-kassir"
   },
   "one-two-three-four": {
-    "name": "One-Two-Three-Four!"
+    "name": "One-Two-Three-Four!",
+    "survivor": "vee-boonyasak"
   },
   "open-handed": {
-    "name": "Open-Handed"
+    "name": "Open-Handed",
+    "survivor": "ace-visconti"
   },
   "overcome": {
-    "name": "Overcome"
+    "name": "Overcome",
+    "survivor": "jonah-vasquez"
   },
   "overzealous": {
-    "name": "Overzealous"
+    "name": "Overzealous",
+    "survivor": "haddie-kaur"
   },
   "parental-guidance": {
-    "name": "Parental Guidance"
+    "name": "Parental Guidance",
+    "survivor": "yoichi-asakawa"
   },
   "pharmacy": {
-    "name": "Pharmacy"
+    "name": "Pharmacy",
+    "survivor": "quentin-smith"
   },
   "plot-twist": {
-    "name": "Plot Twist"
+    "name": "Plot Twist",
+    "survivor": "nicolas-cage"
   },
   "plunderer-s-instinct": {
     "name": "Plunderer's Instinct"
   },
   "poised": {
-    "name": "Poised"
+    "name": "Poised",
+    "survivor": "jane-romero"
   },
   "potential-energy": {
-    "name": "Potential Energy"
+    "name": "Potential Energy",
+    "survivor": "vittorio-toscano"
   },
   "power-struggle": {
-    "name": "Power Struggle"
+    "name": "Power Struggle",
+    "survivor": "elodie-rakoto"
   },
   "premonition": {
     "name": "Premonition"
   },
   "prove-thyself": {
-    "name": "Prove Thyself"
+    "name": "Prove Thyself",
+    "survivor": "dwight-fairfield"
   },
   "quick-and-quiet": {
-    "name": "Quick and Quiet"
+    "name": "Quick and Quiet",
+    "survivor": "meg-thomas"
   },
   "quick-gambit": {
-    "name": "Quick Gambit"
+    "name": "Quick Gambit",
+    "survivor": "vittorio-toscano"
   },
   "rapid-response": {
-    "name": "Rapid Response"
+    "name": "Rapid Response",
+    "survivor": "orela-rose"
   },
   "reactive-healing": {
-    "name": "Reactive Healing"
+    "name": "Reactive Healing",
+    "survivor": "ada-wong"
   },
   "reassurance": {
-    "name": "Reassurance"
+    "name": "Reassurance",
+    "survivor": "rebecca-chambers"
   },
   "red-herring": {
-    "name": "Red Herring"
+    "name": "Red Herring",
+    "survivor": "zarina-kassir"
   },
   "repressed-alliance": {
-    "name": "Repressed Alliance"
+    "name": "Repressed Alliance",
+    "survivor": "cheryl-mason"
   },
   "residual-manifest": {
-    "name": "Residual Manifest"
+    "name": "Residual Manifest",
+    "survivor": "haddie-kaur"
   },
   "resilience": {
     "name": "Resilience"
   },
   "resurgence": {
-    "name": "Resurgence"
+    "name": "Resurgence",
+    "survivor": "jill-valentine"
   },
   "road-life": {
-    "name": "Road Life"
+    "name": "Road Life",
+    "survivor": "vee-boonyasak"
   },
   "rookie-spirit": {
-    "name": "Rookie Spirit"
+    "name": "Rookie Spirit",
+    "survivor": "leon-s-kennedy"
   },
   "saboteur": {
-    "name": "Saboteur"
+    "name": "Saboteur",
+    "survivor": "jake-park"
   },
   "salvation-s-cry": {
-    "name": "Salvation's Cry"
+    "name": "Salvation's Cry",
+    "survivor": "aurora-stardotter"
   },
   "scavenger": {
-    "name": "Scavenger"
+    "name": "Scavenger",
+    "survivor": "gabriel-soma"
   },
   "scene-partner": {
-    "name": "Scene Partner"
+    "name": "Scene Partner",
+    "survivor": "nicolas-cage"
   },
   "second-wind": {
     "name": "Second Wind",
     "renamed_from": {
       "slug": "renewal",
       "name": "Renewal"
-    }
+    },
+    "survivor": "steve-harrington"
   },
   "self-care": {
-    "name": "Self-Care"
+    "name": "Self-Care",
+    "survivor": "claudette-morel"
   },
   "self-preservation": {
-    "name": "Self-Preservation"
+    "name": "Self-Preservation",
+    "survivor": "yun-jin-lee"
   },
   "shared-trauma": {
-    "name": "Shared Trauma"
+    "name": "Shared Trauma",
+    "survivor": "sienna-shaw"
   },
   "shoulder-the-burden": {
-    "name": "Shoulder the Burden"
+    "name": "Shoulder the Burden",
+    "survivor": "taurie-cain"
   },
   "slippery-meat": {
     "name": "Slippery Meat"
@@ -464,112 +597,144 @@
     "name": "Small Game"
   },
   "smash-hit": {
-    "name": "Smash Hit"
+    "name": "Smash Hit",
+    "survivor": "yun-jin-lee"
   },
   "solidarity": {
-    "name": "Solidarity"
+    "name": "Solidarity",
+    "survivor": "jane-romero"
   },
   "soul-guard": {
-    "name": "Soul Guard"
+    "name": "Soul Guard",
+    "survivor": "cheryl-mason"
   },
   "specialist": {
-    "name": "Specialist"
+    "name": "Specialist",
+    "survivor": "lara-croft"
   },
   "spine-chill": {
     "name": "Spine Chill"
   },
   "sprint-burst": {
-    "name": "Sprint Burst"
+    "name": "Sprint Burst",
+    "survivor": "meg-thomas"
   },
   "stake-out": {
-    "name": "Stake Out"
+    "name": "Stake Out",
+    "survivor": "david-tapp"
   },
   "still-sight": {
-    "name": "Still Sight"
+    "name": "Still Sight",
+    "survivor": "aestri-yazar"
   },
   "streetwise": {
-    "name": "Streetwise"
+    "name": "Streetwise",
+    "survivor": "nea-karlsson"
   },
   "strength-in-shadows": {
-    "name": "Strength in Shadows"
+    "name": "Strength in Shadows",
+    "survivor": "sable-ward"
   },
   "teamwork-collective-stealth": {
-    "name": "Teamwork: Collective Stealth"
+    "name": "Teamwork: Collective Stealth",
+    "survivor": "renato-lyra"
   },
   "teamwork-full-circuit": {
-    "name": "Teamwork: Full Circuit"
+    "name": "Teamwork: Full Circuit",
+    "survivor": "dustin-henderson"
   },
   "teamwork-power-of-two": {
-    "name": "Teamwork: Power of Two"
+    "name": "Teamwork: Power of Two",
+    "survivor": "thalita-lyra"
   },
   "teamwork-soft-spoken": {
-    "name": "Teamwork: Soft-Spoken"
+    "name": "Teamwork: Soft-Spoken",
+    "survivor": "eleven"
   },
   "teamwork-throw-down": {
-    "name": "Teamwork: Throw Down"
+    "name": "Teamwork: Throw Down",
+    "survivor": "michonne-grimes"
   },
   "teamwork-toughen-up": {
-    "name": "Teamwork: Toughen Up"
+    "name": "Teamwork: Toughen Up",
+    "survivor": "rick-grimes"
   },
   "technician": {
-    "name": "Technician"
+    "name": "Technician",
+    "survivor": "feng-min"
   },
   "tenacity": {
-    "name": "Tenacity"
+    "name": "Tenacity",
+    "survivor": "david-tapp"
   },
   "this-is-not-happening": {
     "name": "This is Not Happening"
   },
   "troubleshooter": {
-    "name": "Troubleshooter"
+    "name": "Troubleshooter",
+    "survivor": "gabriel-soma"
   },
   "unbreakable": {
-    "name": "Unbreakable"
+    "name": "Unbreakable",
+    "survivor": "william-bill-overbeck"
   },
   "up-the-ante": {
-    "name": "Up the Ante"
+    "name": "Up the Ante",
+    "survivor": "ace-visconti"
   },
   "urban-evasion": {
-    "name": "Urban Evasion"
+    "name": "Urban Evasion",
+    "survivor": "nea-karlsson"
   },
   "valkyrie-s-rage": {
-    "name": "Valkyrie's Rage"
+    "name": "Valkyrie's Rage",
+    "survivor": "sienna-shaw"
   },
   "vigil": {
-    "name": "Vigil"
+    "name": "Vigil",
+    "survivor": "quentin-smith"
   },
   "visionary": {
-    "name": "Visionary"
+    "name": "Visionary",
+    "survivor": "felix-richter"
   },
   "wake-up": {
-    "name": "Wake Up!"
+    "name": "Wake Up!",
+    "survivor": "quentin-smith"
   },
   "we-ll-make-it": {
     "name": "We'll Make It"
   },
   "we-re-gonna-live-forever": {
-    "name": "We're Gonna Live Forever"
+    "name": "We're Gonna Live Forever",
+    "survivor": "david-king"
   },
   "we-see-you": {
-    "name": "We See You"
+    "name": "We See You",
+    "survivor": "eleven"
   },
   "wicked": {
-    "name": "Wicked"
+    "name": "Wicked",
+    "survivor": "sable-ward"
   },
   "wide-open-throttle": {
-    "name": "Wide Open Throttle"
+    "name": "Wide Open Throttle",
+    "survivor": "shane-wiigwaas"
   },
   "will-to-live": {
     "name": "Will to Live",
     "renamed_from": {
       "slug": "decisive-strike",
       "name": "Decisive Strike"
-    }
+    },
+    "survivor": "laurie-strode"
   },
   "windows-of-opportunity": {
-    "name": "Windows of Opportunity"
+    "name": "Windows of Opportunity",
+    "survivor": "kate-denson"
   },
   "wiretap": {
-    "name": "Wiretap"
+    "name": "Wiretap",
+    "survivor": "ada-wong"
   }
 }
