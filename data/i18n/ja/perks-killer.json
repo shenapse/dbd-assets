@@ -6,7 +6,6 @@
   "awakened-awareness": "知覚覚醒",
   "bamboozle": "まやかし",
   "barbecue-chili": "バーベキュー＆チリ",
-  "batteries-included": "電池付き",
   "beast-of-prey": "猛獣",
   "bitter-murmur": "憎悪の囁き",
   "blood-echo": "血の共鳴",
@@ -43,9 +42,14 @@
   "forced-penance": "強制苦行",
   "forever-entwined": "切れない縁",
   "franklin-s-demise": "フランクリンの悲劇",
-  "friends-til-the-end": "死ぬまで親友",
   "funny-business": "悪ふざけ",
   "furtive-chase": "隠密の追跡",
+  "gaining-steam": {
+    "name": "出力アップ",
+    "aliases": [
+      "電池付き"
+    ]
+  },
   "game-afoot": "執拗な狩り",
   "gearhead": "変速機",
   "genetic-limits": "遺伝的限界",
@@ -55,6 +59,12 @@
   "hex-blood-favor": "呪術：血の恩恵",
   "hex-crowd-control": "呪術：クラウドコントロール",
   "hex-devour-hope": "呪術：貪られる希望",
+  "hex-eye-for-an-eye": {
+    "name": "呪術：目には目を",
+    "aliases": [
+      "呪術：二人遊び"
+    ]
+  },
   "hex-face-the-darkness": "呪術：闇との対面",
   "hex-fortune-s-fool": {
     "aliases": [
@@ -74,7 +84,6 @@
   "hex-scared-to-death": "呪術：死ぬほど怖い",
   "hex-the-third-seal": "呪術：第三の封印",
   "hex-thrill-of-the-hunt": "呪術：狩りの興奮",
-  "hex-two-can-play": "呪術：二人遊び",
   "hex-under-your-thumb": "呪術：支配下",
   "hex-undying": "呪術：不死",
   "hex-wretched-fate": "呪術：悲惨な運命",
@@ -123,6 +132,12 @@
   "no-way-out": "袋小路",
   "none-are-free": "誰も自由ではない",
   "nowhere-to-hide": "隠れ場なし",
+  "one-track-mind": {
+    "name": "一点集中型",
+    "aliases": [
+      "死ぬまで親友"
+    ]
+  },
   "oppression": "迫害",
   "overcharge": "オーバーチャージ",
   "overwhelming-presence": "圧倒的存在感",
@@ -135,9 +150,19 @@
   "ravenous": "貪欲",
   "remember-me": "リメンバー・ミー",
   "scourge-hook-floods-of-rage": "悶絶のフック：氾濫する憤怒",
-  "scourge-hook-hangman-s-trick": "悶絶のフック：処刑人の妙技",
+  "scourge-hook-hangman-s-trick": {
+    "name": "悶絶のフック：処刑人の妙技",
+    "aliases": [
+      "処刑人の妙技"
+    ]
+  },
   "scourge-hook-jagged-compass": "悶絶のフック：不規則なコンパス",
-  "scourge-hook-monstrous-shrine": "悶絶のフック：異形の祭壇",
+  "scourge-hook-monstrous-shrine": {
+    "name": "悶絶のフック：異形の祭壇",
+    "aliases": [
+      "異形の祭壇"
+    ]
+  },
   "scourge-hook-pain-resonance": "悶絶のフック：共鳴する苦痛",
   "scourge-hook-weeping-wounds": {
     "aliases": [

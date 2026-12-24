@@ -27,10 +27,6 @@
     "name": "Barbecue & Chili",
     "killer": "the-cannibal"
   },
-  "batteries-included": {
-    "name": "Batteries Included",
-    "killer": "the-good-guy"
-  },
   "beast-of-prey": {
     "name": "Beast of Prey",
     "killer": "the-huntress"
@@ -169,10 +165,6 @@
     "name": "Franklin's Demise",
     "killer": "the-cannibal"
   },
-  "friends-til-the-end": {
-    "name": "Friends 'til the End",
-    "killer": "the-good-guy"
-  },
   "funny-business": {
     "name": "Funny Business",
     "killer": "the-terrifier"
@@ -180,6 +172,17 @@
   "furtive-chase": {
     "name": "Furtive Chase",
     "killer": "the-ghost-face"
+  },
+  "gaining-steam": {
+    "name": "Gaining Steam",
+    "renamed_from": [
+      {
+        "slug": "batteries-included",
+        "name": "Batteries Included"
+      }
+    ],
+    "image_slug": "batteries-included",
+    "killer": "the-good-guy"
   },
   "game-afoot": {
     "name": "Game Afoot",
@@ -216,6 +219,17 @@
   "hex-devour-hope": {
     "name": "Hex: Devour Hope",
     "killer": "the-hag"
+  },
+  "hex-eye-for-an-eye": {
+    "name": "Hex: Eye for an Eye",
+    "renamed_from": [
+      {
+        "slug": "hex-two-can-play",
+        "name": "Hex: Two Can Play"
+      }
+    ],
+    "image_slug": "hex-two-can-play",
+    "killer": "the-good-guy"
   },
   "hex-face-the-darkness": {
     "name": "Hex: Face the Darkness",
@@ -277,10 +291,6 @@
   },
   "hex-thrill-of-the-hunt": {
     "name": "Hex: Thrill of the Hunt"
-  },
-  "hex-two-can-play": {
-    "name": "Hex: Two can Play",
-    "killer": "the-good-guy"
   },
   "hex-under-your-thumb": {
     "name": "Hex: Under Your Thumb",
@@ -436,6 +446,17 @@
     "name": "Nowhere to Hide",
     "killer": "the-knight"
   },
+  "one-track-mind": {
+    "name": "One-Track Mind",
+    "renamed_from": [
+      {
+        "slug": "friends-til-the-end",
+        "name": "Friends 'til the End"
+      }
+    ],
+    "image_slug": "friends-til-the-end",
+    "killer": "the-good-guy"
+  },
   "oppression": {
     "name": "Oppression",
     "killer": "the-twins"
@@ -486,6 +507,12 @@
   },
   "scourge-hook-hangman-s-trick": {
     "name": "Scourge Hook: Hangman's Trick",
+    "renamed_from": [
+      {
+        "slug": "hangman-s-trick",
+        "name": "Hangman's Trick"
+      }
+    ],
     "killer": "the-pig"
   },
   "scourge-hook-jagged-compass": {
@@ -493,7 +520,13 @@
     "killer": "the-houndmaster"
   },
   "scourge-hook-monstrous-shrine": {
-    "name": "Scourge Hook: Monstrous Shrine"
+    "name": "Scourge Hook: Monstrous Shrine",
+    "renamed_from": [
+      {
+        "slug": "monstrous-shrine",
+        "name": "Monstrous Shrine"
+      }
+    ]
   },
   "scourge-hook-pain-resonance": {
     "name": "Scourge Hook: Pain Resonance",
