@@ -76,6 +76,16 @@
   },
   "cruel-limits": {
     "name": "Cruel Limits",
+    "renamed_from": [
+      {
+        "slug": "cruel-limits",
+        "name": "Cruel Limits"
+      },
+      {
+        "slug": "claustrophobia",
+        "name": "Claustrophobia"
+      }
+    ],
     "killer": "the-demogorgon"
   },
   "cull-the-weak": {
@@ -379,6 +389,16 @@
   },
   "mindbreaker": {
     "name": "Mindbreaker",
+    "renamed_from": [
+      {
+        "slug": "mindbreaker",
+        "name": "Mindbreaker"
+      },
+      {
+        "slug": "fearmonger",
+        "name": "Fearmonger"
+      }
+    ],
     "killer": "the-demogorgon"
   },
   "monitor-and-abuse": {
@@ -544,6 +564,16 @@
   },
   "surge": {
     "name": "Surge",
+    "renamed_from": [
+      {
+        "slug": "surge",
+        "name": "Surge"
+      },
+      {
+        "slug": "jolt",
+        "name": "Jolt"
+      }
+    ],
     "killer": "the-demogorgon"
   },
   "surveillance": {

@@ -39,6 +39,10 @@
     "name": "Babysitter",
     "renamed_from": [
       {
+        "slug": "babysitter",
+        "name": "Babysitter"
+      },
+      {
         "slug": "guardian",
         "name": "Guardian"
       }
@@ -73,6 +77,10 @@
   "better-together": {
     "name": "Better Together",
     "renamed_from": [
+      {
+        "slug": "better-together",
+        "name": "Better Together"
+      },
       {
         "slug": "situational-awareness",
         "name": "Situational Awareness"
@@ -171,6 +179,10 @@
   "camaraderie": {
     "name": "Camaraderie",
     "renamed_from": [
+      {
+        "slug": "camaraderie",
+        "name": "Camaraderie"
+      },
       {
         "slug": "kinship",
         "name": "Kinship"
@@ -324,6 +336,10 @@
     "name": "Fixated",
     "renamed_from": [
       {
+        "slug": "fixated",
+        "name": "Fixated"
+      },
+      {
         "slug": "self-aware",
         "name": "Self-aware"
       }
@@ -385,6 +401,10 @@
   "inner-strength": {
     "name": "Inner Strength",
     "renamed_from": [
+      {
+        "slug": "inner-strength",
+        "name": "Inner Strength"
+      },
       {
         "slug": "inner-healing",
         "name": "Inner Healing"
@@ -590,6 +610,10 @@
   "second-wind": {
     "name": "Second Wind",
     "renamed_from": [
+      {
+        "slug": "second-wind",
+        "name": "Second Wind"
+      },
       {
         "slug": "renewal",
         "name": "Renewal"

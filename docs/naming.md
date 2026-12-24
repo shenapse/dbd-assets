@@ -104,6 +104,8 @@ When BHVR renames a perk, `name` holds the current name and `renamed_from` lists
 - A perk renamed back to an earlier name lists that name too, and its entry's slug equals the record's own slug:
   `"babysitter"` has `renamed_from` `Babysitter` -> `Guardian`, with `image_slug` `guardian`. `surge` has `Surge` -> `Jolt` and no
   `image_slug`, as its file is `surge.webp`.
+- The nine Stranger Things perks went through this: renamed in patch 5.3.0 when the license left, restored in 7.3.3
+  ([per-perk change logs](https://deadbydaylight.wiki.gg/wiki/Babysitter)).
 - `validate.py` errors if a former slug is another live record or is used by two records, if `image_slug` is not a former
   slug, or if two records claim one image.
 Currently supported for killer/survivor perks only.
