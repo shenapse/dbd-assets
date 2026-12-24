@@ -60,10 +60,10 @@ Translations: `data/i18n/<lang>/<type>.json`, keyed by the same slugs (`item-var
 `powers` keyed by killer slug).
 Aliases/abbreviations: `data/aliases/<type>.json` (currently `killers`, `maps`, `perks-killer`, `perks-survivor`), keyed by slug:
 `{"<slug>": {"aliases": [...], "abbreviations": [...]}}` (either field optional). `abbreviations` are short capitalised tokens
-without spaces (`DS`, `CoH`); everything else (`Pebble`) is an `aliases` entry. Do not list a perk's own `name` or `renamed_from.name`
+without spaces (`DS`, `CoH`); everything else (`Pebble`) is an `aliases` entry. Do not list a perk's own `name` or `renamed_from` names
 as an alias: they already resolve. `validate.py` checks perk alias files: keys must be slugs of the matching perks file, entries must be
 non-empty strings, and no alias may collide (case/space/punctuation-insensitive: lowercase, strip `[\s\-_'.&"]`) with another perk's
-name, `renamed_from.name` or alias on the same side (killer and survivor perks are resolved separately).
+name, former name or alias on the same side (killer and survivor perks are resolved separately).
 
 ## Outfits
 Full cosmetic outfits (sets), one record per named set, in `outfits-killer.json` / `outfits-survivor.json`:
@@ -90,9 +90,24 @@ Full cosmetic outfits (sets), one record per named set, in `outfits-killer.json`
   are not translated by these files.
 
 ## Renamed perks
-When BHVR renames a perk, the record gets the new slug/`name` and keeps its old image file untouched:
-`"renamed_from": {"slug": "decisive-strike", "name": "Decisive Strike"}` -> image stays at `images/perks/survivor/decisive-strike.webp`.
-`validate.py` resolves the image through `renamed_from.slug` and errors if that slug is also a live record or its file is claimed twice.
+When BHVR renames a perk, `name` holds the current name and `renamed_from` lists every former one, **oldest first**, as
+`{"slug", "name"}` pairs. The old image file is left untouched; `image_slug` points at it:
+```json
+"will-to-live": {
+  "name": "Will to Live",
+  "renamed_from": [{"slug": "decisive-strike", "name": "Decisive Strike"}],
+  "image_slug": "decisive-strike"
+}
+```
+- The image is `images/perks/<side>/<image_slug>.webp`, or `<slug>.webp` when `image_slug` is absent. Never derive the path
+  from `renamed_from`.
+- A perk renamed back to an earlier name lists that name too, and its entry's slug equals the record's own slug:
+  `"babysitter"` has `renamed_from` `Babysitter` -> `Guardian`, with `image_slug` `guardian`. `surge` has `Surge` -> `Jolt` and no
+  `image_slug`, as its file is `surge.webp`.
+- The nine Stranger Things perks went through this: renamed in patch 5.3.0 when the license left, restored in 7.3.3
+  ([per-perk change logs](https://deadbydaylight.wiki.gg/wiki/Babysitter)).
+- `validate.py` errors if a former slug is another live record or is used by two records, if `image_slug` is not a former
+  slug, or if two records claim one image.
 Currently supported for killer/survivor perks only.
 
 ## Scripts

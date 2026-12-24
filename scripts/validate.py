@@ -67,14 +67,14 @@ for f in glob.glob(f"{ROOT}/data/aliases/*.json"):
     for k in json.load(open(f, encoding="utf-8")):
         if k not in ent[n]: errors.append(f"{os.path.relpath(f, ROOT)}: unknown key {k}")
 
-# perk aliases/abbreviations: non-empty strings; no alias may equal (normalized) another perk's name, renamed_from.name or alias on the same side
+# perk aliases/abbreviations: non-empty strings; no alias may equal (normalized) another perk's name, former name or alias on the same side
 norm = lambda s: re.sub(r"[\s\-_'.&\"]+", "", s.lower())
 for side in ("killer", "survivor"):
     f, recs = f"{ROOT}/data/aliases/perks-{side}.json", ent[f"perks-{side}"]
     if not os.path.exists(f): continue
     rel, owner = os.path.relpath(f, ROOT), {}
     for k, v in recs.items():
-        for nm in (v["name"], (v.get("renamed_from") or {}).get("name")):
+        for nm in (v["name"], *(r.get("name") for r in v.get("renamed_from", []))):
             if nm: owner.setdefault(norm(nm), set()).add(k)
     for k, d in json.load(open(f, encoding="utf-8")).items():
         for field, vals in d.items():
@@ -83,7 +83,7 @@ for side in ("killer", "survivor"):
             for a in vals:
                 if not isinstance(a, str) or not a.strip(): errors.append(f"{rel}: {k}: empty/non-string {field} entry {a!r}"); continue
                 owner.setdefault(norm(a), set()).add(k)
-    # collisions: any normalized string claimed by more than one perk (own name/renamed_from/alias of a different slug)
+    # collisions: any normalized string claimed by more than one perk (own name/former name/alias of a different slug)
     for n, ks in sorted(owner.items()):
         if len(ks) > 1: errors.append(f"{rel}: '{n}' is claimed by multiple perks: {sorted(ks)}")
 
@@ -96,18 +96,31 @@ def exp(path, label):
         if os.path.isfile(f"{ROOT}/images/{png}"):
             path = png
     expected[path] = label
-# A renamed perk keeps its old file: "renamed_from": {"slug": <old slug>, "name": <old name>} -> image stored under the old slug.
+# renamed_from lists a perk's former names, oldest first. A renamed perk keeps its old file: "image_slug" names it
+# (a former slug); without it the image is stored under the record's own slug.
 for side in ("killer", "survivor"):
-    recs = ent[f"perks-{side}"]
+    recs, former = ent[f"perks-{side}"], {}
     for k, v in recs.items():
-        r = v.get("renamed_from")
-        if r is None: exp(f"perks/{side}/{k}.webp", k); continue
-        old = r.get("slug", "") if isinstance(r, dict) else ""
-        if not SLUG_RE.match(old) or not r.get("name"): errors.append(f"perks-{side}: {k}: renamed_from needs valid 'slug' and 'name'"); continue
-        if old in recs: errors.append(f"perks-{side}: {k}: renamed_from slug '{old}' is also a live record")
-        path = f"perks/{side}/{old}.webp"
+        history = v.get("renamed_from", [])
+        if not isinstance(history, list) or ("renamed_from" in v and not history):
+            errors.append(f"perks-{side}: {k}: renamed_from must be a non-empty list"); history = []
+        slugs, names = [], []
+        for r in history:
+            old, nm = (r.get("slug"), r.get("name")) if isinstance(r, dict) else (None, None)
+            if not (isinstance(old, str) and SLUG_RE.match(old) and nonempty(nm)):
+                errors.append(f"perks-{side}: {k}: renamed_from entries need valid 'slug' and 'name'"); continue
+            # own slug is allowed: the perk was renamed back to an earlier name
+            if old != k and old in recs: errors.append(f"perks-{side}: {k}: renamed_from slug '{old}' is also a live record")
+            if former.setdefault(old, k) != k: errors.append(f"perks-{side}: {k}: renamed_from slug '{old}' is also used by '{former[old]}'")
+            slugs.append(old); names.append(nm)
+        chain = names + [v.get("name")]
+        if any(a == b for a, b in zip(chain, chain[1:])): errors.append(f"perks-{side}: {k}: consecutive names in renamed_from/name must differ")
+        image = v.get("image_slug", k)
+        if "image_slug" in v and (image == k or image not in slugs):
+            errors.append(f"perks-{side}: {k}: image_slug must be a former slug from renamed_from"); image = k
+        path = f"perks/{side}/{image}.webp"
         if path in expected: errors.append(f"perks-{side}: {k}: image {path} is already claimed by '{expected[path]}'")
-        exp(path, f"{k} (renamed from {old})")
+        exp(path, k if image == k else f"{k} (renamed from {image})")
 for k in ent["offerings"]: exp(f"offerings/{k}.webp", k)
 for k in ent["survivors"]: exp(f"survivors/portrait/{k}.webp", k)
 for k in ent["killers"]:
