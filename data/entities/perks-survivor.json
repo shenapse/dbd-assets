@@ -37,10 +37,13 @@
   },
   "babysitter": {
     "name": "Babysitter",
-    "renamed_from": {
-      "slug": "guardian",
-      "name": "Guardian"
-    },
+    "renamed_from": [
+      {
+        "slug": "guardian",
+        "name": "Guardian"
+      }
+    ],
+    "image_slug": "guardian",
     "survivor": "steve-harrington"
   },
   "background-player": {
@@ -69,10 +72,13 @@
   },
   "better-together": {
     "name": "Better Together",
-    "renamed_from": {
-      "slug": "situational-awareness",
-      "name": "Situational Awareness"
-    },
+    "renamed_from": [
+      {
+        "slug": "situational-awareness",
+        "name": "Situational Awareness"
+      }
+    ],
+    "image_slug": "situational-awareness",
     "survivor": "nancy-wheeler"
   },
   "bite-the-bullet": {
@@ -133,10 +139,13 @@
   },
   "bound-by-obsession": {
     "name": "Bound by Obsession",
-    "renamed_from": {
-      "slug": "object-of-obsession",
-      "name": "Object of Obsession"
-    },
+    "renamed_from": [
+      {
+        "slug": "object-of-obsession",
+        "name": "Object of Obsession"
+      }
+    ],
+    "image_slug": "object-of-obsession",
     "survivor": "laurie-strode"
   },
   "breakdown": {
@@ -161,10 +170,13 @@
   },
   "camaraderie": {
     "name": "Camaraderie",
-    "renamed_from": {
-      "slug": "kinship",
-      "name": "Kinship"
-    },
+    "renamed_from": [
+      {
+        "slug": "kinship",
+        "name": "Kinship"
+      }
+    ],
+    "image_slug": "kinship",
     "survivor": "steve-harrington"
   },
   "champion-of-light": {
@@ -259,10 +271,13 @@
   },
   "down-to-the-last": {
     "name": "Down to the Last",
-    "renamed_from": {
-      "slug": "sole-survivor",
-      "name": "Sole Survivor"
-    },
+    "renamed_from": [
+      {
+        "slug": "sole-survivor",
+        "name": "Sole Survivor"
+      }
+    ],
+    "image_slug": "sole-survivor",
     "survivor": "laurie-strode"
   },
   "dramaturgy": {
@@ -307,10 +322,13 @@
   },
   "fixated": {
     "name": "Fixated",
-    "renamed_from": {
-      "slug": "self-aware",
-      "name": "Self-aware"
-    },
+    "renamed_from": [
+      {
+        "slug": "self-aware",
+        "name": "Self-aware"
+      }
+    ],
+    "image_slug": "self-aware",
     "survivor": "nancy-wheeler"
   },
   "flashbang": {
@@ -366,10 +384,13 @@
   },
   "inner-strength": {
     "name": "Inner Strength",
-    "renamed_from": {
-      "slug": "inner-healing",
-      "name": "Inner Healing"
-    },
+    "renamed_from": [
+      {
+        "slug": "inner-healing",
+        "name": "Inner Healing"
+      }
+    ],
+    "image_slug": "inner-healing",
     "survivor": "nancy-wheeler"
   },
   "invocation-treacherous-crows": {
@@ -568,10 +589,13 @@
   },
   "second-wind": {
     "name": "Second Wind",
-    "renamed_from": {
-      "slug": "renewal",
-      "name": "Renewal"
-    },
+    "renamed_from": [
+      {
+        "slug": "renewal",
+        "name": "Renewal"
+      }
+    ],
+    "image_slug": "renewal",
     "survivor": "steve-harrington"
   },
   "self-care": {
@@ -723,10 +747,13 @@
   },
   "will-to-live": {
     "name": "Will to Live",
-    "renamed_from": {
-      "slug": "decisive-strike",
-      "name": "Decisive Strike"
-    },
+    "renamed_from": [
+      {
+        "slug": "decisive-strike",
+        "name": "Decisive Strike"
+      }
+    ],
+    "image_slug": "decisive-strike",
     "survivor": "laurie-strode"
   },
   "windows-of-opportunity": {
