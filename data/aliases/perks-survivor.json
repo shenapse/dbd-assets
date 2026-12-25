@@ -1,12 +1,48 @@
 {
+  "adrenaline": {
+    "aliases": [
+      "Adren"
+    ]
+  },
   "balanced-landing": {
+    "aliases": [
+      "Balanced"
+    ],
     "abbreviations": [
       "BL"
     ]
   },
   "boon-circle-of-healing": {
+    "aliases": [
+      "Circle of Healing"
+    ],
     "abbreviations": [
       "CoH"
+    ]
+  },
+  "boon-dark-theory": {
+    "aliases": [
+      "Dark Theory"
+    ]
+  },
+  "boon-exponential": {
+    "aliases": [
+      "Exponential"
+    ]
+  },
+  "boon-illumination": {
+    "aliases": [
+      "Illumination"
+    ]
+  },
+  "boon-shadow-step": {
+    "aliases": [
+      "Shadow Step"
+    ]
+  },
+  "boon-steadfast": {
+    "aliases": [
+      "Steadfast"
     ]
   },
   "borrowed-time": {
@@ -14,9 +50,19 @@
       "BT"
     ]
   },
+  "botany-knowledge": {
+    "aliases": [
+      "Botany"
+    ]
+  },
   "bound-by-obsession": {
     "abbreviations": [
       "OOO"
+    ]
+  },
+  "built-to-last": {
+    "abbreviations": [
+      "BTL"
     ]
   },
   "dead-hard": {
@@ -24,9 +70,24 @@
       "DH"
     ]
   },
+  "deja-vu": {
+    "aliases": [
+      "Déjà Vu"
+    ]
+  },
+  "deliverance": {
+    "aliases": [
+      "Deli"
+    ]
+  },
   "diversion": {
     "aliases": [
       "Pebble"
+    ]
+  },
+  "extrasensory-perception": {
+    "abbreviations": [
+      "ESP"
     ]
   },
   "for-the-people": {
@@ -34,9 +95,32 @@
       "FTP"
     ]
   },
+  "invocation-treacherous-crows": {
+    "aliases": [
+      "Treacherous Crows"
+    ]
+  },
+  "invocation-weaving-spiders": {
+    "aliases": [
+      "Weaving Spiders"
+    ]
+  },
   "made-for-this": {
     "abbreviations": [
       "MFT"
+    ]
+  },
+  "mettle-of-man": {
+    "aliases": [
+      "Mettle"
+    ],
+    "abbreviations": [
+      "MoM"
+    ]
+  },
+  "no-one-left-behind": {
+    "abbreviations": [
+      "NOLB"
     ]
   },
   "off-the-record": {
@@ -44,9 +128,69 @@
       "OTR"
     ]
   },
+  "plunderer-s-instinct": {
+    "aliases": [
+      "Plunderer's"
+    ]
+  },
+  "prove-thyself": {
+    "aliases": [
+      "Prove"
+    ]
+  },
+  "quick-and-quiet": {
+    "abbreviations": [
+      "Q&Q"
+    ]
+  },
+  "repressed-alliance": {
+    "aliases": [
+      "Repressed"
+    ]
+  },
+  "saboteur": {
+    "aliases": [
+      "Sabo"
+    ]
+  },
   "sprint-burst": {
     "abbreviations": [
       "SB"
+    ]
+  },
+  "teamwork-collective-stealth": {
+    "aliases": [
+      "Collective Stealth"
+    ]
+  },
+  "teamwork-full-circuit": {
+    "aliases": [
+      "Full Circuit"
+    ]
+  },
+  "teamwork-power-of-two": {
+    "aliases": [
+      "Power of Two"
+    ]
+  },
+  "teamwork-soft-spoken": {
+    "aliases": [
+      "Soft-Spoken"
+    ]
+  },
+  "teamwork-throw-down": {
+    "aliases": [
+      "Throw Down"
+    ]
+  },
+  "teamwork-toughen-up": {
+    "aliases": [
+      "Toughen Up"
+    ]
+  },
+  "this-is-not-happening": {
+    "abbreviations": [
+      "TINH"
     ]
   },
   "unbreakable": {
@@ -54,14 +198,37 @@
       "UB"
     ]
   },
+  "urban-evasion": {
+    "aliases": [
+      "Urban"
+    ]
+  },
+  "we-ll-make-it": {
+    "abbreviations": [
+      "WMI"
+    ]
+  },
+  "we-re-gonna-live-forever": {
+    "abbreviations": [
+      "WGLF"
+    ]
+  },
   "will-to-live": {
+    "aliases": [
+      "Decisive",
+      "D-Strike"
+    ],
     "abbreviations": [
       "DS"
     ]
   },
   "windows-of-opportunity": {
     "aliases": [
-      "Run to Yellow"
+      "Run to Yellow",
+      "Windows"
+    ],
+    "abbreviations": [
+      "WoO"
     ]
   }
 }

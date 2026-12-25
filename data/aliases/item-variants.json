@@ -1,0 +1,47 @@
+{
+  "flashlight/flashlight": {
+    "aliases": [
+      "Yellow Flashlight"
+    ]
+  },
+  "flashlight/sport-flashlight": {
+    "aliases": [
+      "Green Flashlight"
+    ]
+  },
+  "flashlight/utility-flashlight": {
+    "aliases": [
+      "Purple Flashlight"
+    ]
+  },
+  "med-kit/camping-aid-kit": {
+    "aliases": [
+      "Brown Medkit"
+    ]
+  },
+  "med-kit/emergency-med-kit": {
+    "aliases": [
+      "Green Medkit"
+    ]
+  },
+  "med-kit/first-aid-kit": {
+    "aliases": [
+      "Yellow Medkit"
+    ]
+  },
+  "med-kit/ranger-med-kit": {
+    "aliases": [
+      "Purple Medkit"
+    ]
+  },
+  "toolbox/toolbox": {
+    "aliases": [
+      "Yellow Toolbox"
+    ]
+  },
+  "toolbox/worn-out-tools": {
+    "aliases": [
+      "Brown Toolbox"
+    ]
+  }
+}

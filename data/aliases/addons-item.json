@@ -1,0 +1,33 @@
+{
+  "flashlight/high-end-sapphire-lens": {
+    "aliases": [
+      "Sapphire Lens"
+    ]
+  },
+  "med-kit/anti-haemorrhagic-syringe": {
+    "aliases": [
+      "Syringe",
+      "Anti-Hemorrhagic Syringe"
+    ]
+  },
+  "med-kit/bandages": {
+    "aliases": [
+      "Brown Charges"
+    ]
+  },
+  "med-kit/gel-dressings": {
+    "aliases": [
+      "Pink Charges"
+    ]
+  },
+  "med-kit/styptic-agent": {
+    "aliases": [
+      "Styptic"
+    ]
+  },
+  "toolbox/brand-new-part": {
+    "abbreviations": [
+      "BNP"
+    ]
+  }
+}

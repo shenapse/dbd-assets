@@ -20,13 +20,57 @@
     ]
   },
   "dead-dawg-saloon": {
+    "aliases": [
+      "Dead Dawg"
+    ],
     "abbreviations": [
       "DDS"
+    ]
+  },
+  "eyrie-of-crows": {
+    "aliases": [
+      "Eyrie"
+    ]
+  },
+  "father-campbell-s-chapel": {
+    "aliases": [
+      "Father Campbell's",
+      "Chapel"
+    ]
+  },
+  "fractured-cowshed": {
+    "aliases": [
+      "Cowshed"
+    ]
+  },
+  "freddy-fazbear-s-pizza": {
+    "aliases": [
+      "Freddy Fazbear's"
+    ]
+  },
+  "greenville-square": {
+    "aliases": [
+      "Greenville"
+    ]
+  },
+  "groaning-storehouse": {
+    "aliases": [
+      "Storehouse"
     ]
   },
   "hawkins-national-laboratory": {
     "abbreviations": [
       "Hawkins"
+    ]
+  },
+  "ironworks-of-misery": {
+    "aliases": [
+      "Ironworks"
+    ]
+  },
+  "lampkin-lane": {
+    "aliases": [
+      "Haddonfield"
     ]
   },
   "midwich-elementary-school": {
@@ -40,6 +84,11 @@
       "MOR"
     ]
   },
+  "nostromo-wreckage": {
+    "aliases": [
+      "Nostromo"
+    ]
+  },
   "ormond-lake-mine": {
     "abbreviations": [
       "OLM"
@@ -47,12 +96,51 @@
   },
   "raccoon-city-police-station": {
     "abbreviations": [
-      "RPD"
+      "RPD",
+      "RCPD"
+    ]
+  },
+  "rancid-abattoir": {
+    "aliases": [
+      "Abattoir"
+    ]
+  },
+  "the-game": {
+    "aliases": [
+      "Gideon"
+    ]
+  },
+  "the-pale-rose": {
+    "aliases": [
+      "Pale Rose"
+    ]
+  },
+  "the-shattered-square": {
+    "aliases": [
+      "Shattered Square"
+    ]
+  },
+  "the-temple-of-purgation": {
+    "aliases": [
+      "Temple of Purgation",
+      "Temple"
+    ]
+  },
+  "the-thompson-house": {
+    "aliases": [
+      "Thompson House"
+    ]
+  },
+  "toba-landing": {
+    "aliases": [
+      "Toba"
     ]
   },
   "treatment-theatre": {
     "aliases": [
-      "Lery"
+      "Lery",
+      "Lery's",
+      "Treatment Theater"
     ]
   },
   "wrecker-s-yard": {

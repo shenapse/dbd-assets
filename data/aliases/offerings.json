@@ -1,0 +1,41 @@
+{
+  "bloody-party-streamers": {
+    "aliases": [
+      "Streamers",
+      "Party Streamers"
+    ],
+    "abbreviations": [
+      "BPS"
+    ]
+  },
+  "cypress-memento-mori": {
+    "aliases": [
+      "Cypress Mori"
+    ]
+  },
+  "ebony-memento-mori": {
+    "aliases": [
+      "Ebony Mori"
+    ]
+  },
+  "escape-cake": {
+    "aliases": [
+      "Escape Cake"
+    ]
+  },
+  "ivory-memento-mori": {
+    "aliases": [
+      "Ivory Mori"
+    ]
+  },
+  "sacrificial-ward": {
+    "aliases": [
+      "Ward"
+    ]
+  },
+  "survivor-pudding": {
+    "aliases": [
+      "Pudding"
+    ]
+  }
+}

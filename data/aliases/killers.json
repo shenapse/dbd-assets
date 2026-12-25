@@ -3,7 +3,8 @@
     "aliases": [
       "Springtrap",
       "William",
-      "Afton"
+      "Afton",
+      "William Afton"
     ]
   },
   "the-artist": {
@@ -19,7 +20,8 @@
   },
   "the-cannibal": {
     "aliases": [
-      "Bubba"
+      "Bubba",
+      "Leatherface"
     ]
   },
   "the-cenobite": {
@@ -40,7 +42,8 @@
   },
   "the-deathslinger": {
     "aliases": [
-      "Caleb"
+      "Caleb",
+      "Slinger"
     ]
   },
   "the-demogorgon": {
@@ -62,6 +65,9 @@
   "the-executioner": {
     "aliases": [
       "Pyramid Head"
+    ],
+    "abbreviations": [
+      "PH"
     ]
   },
   "the-first": {
@@ -81,14 +87,16 @@
   "the-ghoul": {
     "aliases": [
       "Ken",
-      "Kaneki"
+      "Kaneki",
+      "Ken Kaneki"
     ]
   },
   "the-good-guy": {
     "aliases": [
       "Chucky",
       "Doll",
-      "Charles"
+      "Charles",
+      "Charles Lee Ray"
     ]
   },
   "the-hag": {
@@ -98,7 +106,8 @@
   },
   "the-hillbilly": {
     "aliases": [
-      "Max"
+      "Max",
+      "Billy"
     ]
   },
   "the-houndmaster": {
@@ -139,18 +148,21 @@
   "the-mastermind": {
     "aliases": [
       "Albert",
-      "Wesker"
+      "Wesker",
+      "Albert Wesker"
     ]
   },
   "the-nemesis": {
     "aliases": [
-      "Nemmy"
+      "Nemmy",
+      "Nemi"
     ]
   },
   "the-nightmare": {
     "aliases": [
       "Freddy",
-      "Krueger"
+      "Krueger",
+      "Freddy Krueger"
     ]
   },
   "the-nurse": {
@@ -170,7 +182,8 @@
   },
   "the-pig": {
     "aliases": [
-      "Amanda"
+      "Amanda",
+      "Amanda Young"
     ]
   },
   "the-plague": {
@@ -181,12 +194,15 @@
   "the-shape": {
     "aliases": [
       "Myers",
-      "Michael"
+      "Michael",
+      "Michael Myers",
+      "Mikey"
     ]
   },
   "the-singularity": {
     "aliases": [
-      "Larry"
+      "Larry",
+      "Hux"
     ]
   },
   "the-skull-merchant": {
@@ -198,12 +214,14 @@
   "the-slasher": {
     "aliases": [
       "Jason",
-      "Voorhees"
+      "Voorhees",
+      "Jason Voorhees"
     ]
   },
   "the-spirit": {
     "aliases": [
-      "Rin"
+      "Rin",
+      "Rin Yamaoka"
     ]
   },
   "the-terrifier": {
@@ -238,12 +256,14 @@
   "the-wraith": {
     "aliases": [
       "Philip",
-      "Ojomo"
+      "Ojomo",
+      "Bing Bong"
     ]
   },
   "the-xenomorph": {
     "aliases": [
-      "Alien"
+      "Alien",
+      "Xeno"
     ]
   }
 }
