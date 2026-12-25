@@ -2,7 +2,7 @@
 
 Dead by Daylight vocabulary data and icon/art assets.
 
-- `data/` — vocabulary: `entities/` (canonical records, incl. killer/survivor outfits), `i18n/<lang>/`, `aliases/` (killers, maps, killer/survivor perks)
+- `data/` — vocabulary: `entities/` (canonical records, incl. killer/survivor outfits), `i18n/<lang>/`, `aliases/` (community nicknames and abbreviations; other languages in `aliases/<lang>/`)
 - `images/` — WebP and PNG masters laid out by slug (see `docs/naming.md`). `images/ui/` holds generic UI art.
 - `scripts/` — `validate.py`, `build_index.py`
 - `dist/` — generated indexes (records plus translated `names`) + manifest (git-ignored)

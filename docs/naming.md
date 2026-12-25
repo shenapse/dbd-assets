@@ -58,12 +58,22 @@ have neither. Links, power names and the translations added with them come from 
 
 Translations: `data/i18n/<lang>/<type>.json`, keyed by the same slugs (`item-variants` keyed `<item>/<variant>`,
 `powers` keyed by killer slug).
-Aliases/abbreviations: `data/aliases/<type>.json` (currently `killers`, `maps`, `perks-killer`, `perks-survivor`), keyed by slug:
-`{"<slug>": {"aliases": [...], "abbreviations": [...]}}` (either field optional). `abbreviations` are short capitalised tokens
-without spaces (`DS`, `CoH`); everything else (`Pebble`) is an `aliases` entry. Do not list a perk's own `name` or `renamed_from` names
-as an alias: they already resolve. `validate.py` checks perk alias files: keys must be slugs of the matching perks file, entries must be
-non-empty strings, and no alias may collide (case/space/punctuation-insensitive: lowercase, strip `[\s\-_'.&"]`) with another perk's
-name, former name or alias on the same side (killer and survivor perks are resolved separately).
+A translation is a string, or `{"name", "aliases"}` when the record had other **official** names in that language. Those `aliases`
+are names the game itself used (`決死の一撃` for `will-to-live`). Community nicknames do not go there.
+
+Aliases/abbreviations: `data/aliases/<type>.json`, keyed by the same slugs:
+`{"<slug>": {"aliases": [...], "abbreviations": [...]}}` (either field optional). Any translatable type can have a file; `item-variants`
+is keyed `<item>/<variant>`. `abbreviations` are short capitalised tokens without spaces (`DS`, `CoH`); everything else (`Pebble`) is
+an `aliases` entry. Only list terms that are widely used and mean one record of that type. Do not list a perk's own `name` or
+`renamed_from` names as an alias: they already resolve. A name without its category prefix (`Ruin` for `Hex: Ruin`) is an alias.
+
+Community nicknames in other languages: `data/aliases/<lang>/<type>.json`, in the same format (`デッハ` for `dead-hard`). `<lang>` must
+have a `data/i18n/<lang>/` directory.
+
+`validate.py` checks every alias file: keys must be slugs of that type, entries must be non-empty strings, and no alias may collide
+(case/space/punctuation-insensitive: lowercase, strip `[\s\-_'.&"]`) with another record's name, former name or alias of the same type
+(killer and survivor perks are separate types). Language files are also checked against the English aliases and that language's
+translations, and must not repeat a record's own translated names.
 
 ## Outfits
 Full cosmetic outfits (sets), one record per named set, in `outfits-killer.json` / `outfits-survivor.json`:
