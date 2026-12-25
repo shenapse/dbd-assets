@@ -62,30 +62,60 @@ for f in glob.glob(f"{ROOT}/data/i18n/*/*.json"):
     n = os.path.basename(f)[:-5]
     for k in json.load(open(f, encoding="utf-8")):
         if n not in valid or k not in valid[n]: errors.append(f"{os.path.relpath(f, ROOT)}: unknown key {k}")
-for f in glob.glob(f"{ROOT}/data/aliases/*.json"):
-    n = os.path.basename(f)[:-5]
-    for k in json.load(open(f, encoding="utf-8")):
-        if k not in ent[n]: errors.append(f"{os.path.relpath(f, ROOT)}: unknown key {k}")
 
-# perk aliases/abbreviations: non-empty strings; no alias may equal (normalized) another perk's name, former name or alias on the same side
+# aliases/abbreviations: data/aliases/<type>.json (English) and data/aliases/<lang>/<type>.json (nicknames in that language).
+# Known keys, non-empty strings, and no alias may equal (normalized) another record's name, former name or alias of the
+# same type. A language file is also checked against the English names and aliases and that language's translations.
 norm = lambda s: re.sub(r"[\s\-_'.&\"]+", "", s.lower())
-for side in ("killer", "survivor"):
-    f, recs = f"{ROOT}/data/aliases/perks-{side}.json", ent[f"perks-{side}"]
-    if not os.path.exists(f): continue
-    rel, owner = os.path.relpath(f, ROOT), {}
-    for k, v in recs.items():
-        for nm in (v["name"], *(r.get("name") for r in v.get("renamed_from", []))):
-            if nm: owner.setdefault(norm(nm), set()).add(k)
+names = {n: {k: [v["name"], *(r["name"] for r in v.get("renamed_from", []) if isinstance(r, dict) and r.get("name"))]
+             for k, v in d.items()} for n, d in ent.items()}
+names["powers"] = {k: [v["power"]] for k, v in ent["killers"].items() if isinstance(v.get("power"), str)}
+names["item-variants"] = {f"{t}/{s}": [v["name"]] for t, i in ent["items"].items() for s, v in i["variants"].items()}
+def load_aliases(f, n):
+    """Return {slug: [alias, ...]} with the well-formed entries; report the others."""
+    rel, out = os.path.relpath(f, ROOT), {}
     for k, d in json.load(open(f, encoding="utf-8")).items():
+        if k not in valid[n]: errors.append(f"{rel}: unknown key {k}"); continue
+        if not isinstance(d, dict): errors.append(f"{rel}: {k}: expected an object"); continue
         for field, vals in d.items():
             if field not in ("aliases", "abbreviations") or not isinstance(vals, list):
                 errors.append(f"{rel}: {k}: expected only list fields 'aliases'/'abbreviations', got {field!r}"); continue
             for a in vals:
-                if not isinstance(a, str) or not a.strip(): errors.append(f"{rel}: {k}: empty/non-string {field} entry {a!r}"); continue
-                owner.setdefault(norm(a), set()).add(k)
-    # collisions: any normalized string claimed by more than one perk (own name/former name/alias of a different slug)
-    for n, ks in sorted(owner.items()):
-        if len(ks) > 1: errors.append(f"{rel}: '{n}' is claimed by multiple perks: {sorted(ks)}")
+                if not isinstance(a, str) or not norm(a): errors.append(f"{rel}: {k}: empty/non-string {field} entry {a!r}"); continue
+                out.setdefault(k, []).append(a)
+    return out
+def check_collisions(rel, n, name_sets, alias_sets):
+    owner, aliased = {}, set()
+    for sets, is_alias in ((name_sets, False), (alias_sets, True)):
+        for d in sets:
+            for k, vals in d.items():
+                for a in vals:
+                    owner.setdefault(norm(a), set()).add(k)
+                    if is_alias: aliased.add(norm(a))
+    # Two add-ons or outfits may share a name, so only perk names must be unique without an alias involved.
+    for a, ks in sorted(owner.items()):
+        if len(ks) > 1 and (a in aliased or n.startswith("perks-")):
+            errors.append(f"{rel}: '{a}' is claimed by multiple {'perks' if n.startswith('perks-') else 'records'}: {sorted(ks)}")
+english = {}
+for f in sorted(glob.glob(f"{ROOT}/data/aliases/*.json")):
+    n, rel = os.path.basename(f)[:-5], os.path.relpath(f, ROOT)
+    if n not in valid: errors.append(f"{rel}: unknown type {n!r}"); continue
+    english[n] = load_aliases(f, n)
+    check_collisions(rel, n, [names[n]], [english[n]])
+for f in sorted(glob.glob(f"{ROOT}/data/aliases/*/*.json")):
+    n, lang, rel = os.path.basename(f)[:-5], os.path.basename(os.path.dirname(f)), os.path.relpath(f, ROOT)
+    if n not in valid: errors.append(f"{rel}: unknown type {n!r}"); continue
+    if not os.path.isdir(f"{ROOT}/data/i18n/{lang}"): errors.append(f"{rel}: unknown language {lang!r}"); continue
+    tf, translated = f"{ROOT}/data/i18n/{lang}/{n}.json", {}
+    if os.path.exists(tf):
+        for k, t in json.load(open(tf, encoding="utf-8")).items():
+            translated[k] = [t] if isinstance(t, str) else [t["name"], *t.get("aliases", [])]
+    own = load_aliases(f, n)
+    for k, vals in own.items():
+        known = {norm(a) for a in translated.get(k, [])}
+        for a in vals:
+            if norm(a) in known: errors.append(f"{rel}: {k}: {a!r} is already a name in data/i18n/{lang}/{n}.json")
+    check_collisions(rel, n, [names[n], translated], [english.get(n, {}), own])
 
 # images <-> records
 expected = {}

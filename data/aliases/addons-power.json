@@ -1,0 +1,50 @@
+{
+  "the-blight/alchemist-s-ring": {
+    "aliases": [
+      "Alch Ring"
+    ]
+  },
+  "the-blight/compound-thirty-three": {
+    "aliases": [
+      "Compound 33"
+    ],
+    "abbreviations": [
+      "C33"
+    ]
+  },
+  "the-blight/iridescent-blight-tag": {
+    "aliases": [
+      "Iri Tag"
+    ]
+  },
+  "the-clown/redhead-s-pinky-finger": {
+    "aliases": [
+      "Pinky Finger"
+    ]
+  },
+  "the-deathslinger/iridescent-coin": {
+    "aliases": [
+      "Iri Coin"
+    ]
+  },
+  "the-huntress/iridescent-head": {
+    "aliases": [
+      "Iri Head"
+    ]
+  },
+  "the-shape/judith-s-tombstone": {
+    "aliases": [
+      "Judith's"
+    ]
+  },
+  "the-spirit/mother-daughter-ring": {
+    "abbreviations": [
+      "MDR"
+    ]
+  },
+  "the-trapper/iridescent-stone": {
+    "aliases": [
+      "Iri Stone"
+    ]
+  }
+}

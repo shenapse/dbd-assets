@@ -1,4 +1,28 @@
 {
+  "a-nurse-s-calling": {
+    "aliases": [
+      "Nurse's Calling",
+      "Nurse's"
+    ]
+  },
+  "barbecue-chili": {
+    "aliases": [
+      "Barbecue and Chili"
+    ],
+    "abbreviations": [
+      "BBQ"
+    ]
+  },
+  "call-of-brine": {
+    "abbreviations": [
+      "CoB"
+    ]
+  },
+  "corrupt-intervention": {
+    "aliases": [
+      "Corrupt"
+    ]
+  },
   "cruel-limits": {
     "aliases": [
       "Claustrophobia"
@@ -9,9 +33,132 @@
       "DMS"
     ]
   },
+  "franklin-s-demise": {
+    "aliases": [
+      "Franklin's"
+    ]
+  },
+  "grim-embrace": {
+    "aliases": [
+      "Grim"
+    ]
+  },
+  "hex-blood-favor": {
+    "aliases": [
+      "Blood Favor"
+    ]
+  },
+  "hex-crowd-control": {
+    "aliases": [
+      "Crowd Control"
+    ]
+  },
+  "hex-devour-hope": {
+    "aliases": [
+      "Devour Hope",
+      "Devour"
+    ]
+  },
+  "hex-eye-for-an-eye": {
+    "aliases": [
+      "Eye for an Eye",
+      "Two Can Play"
+    ]
+  },
+  "hex-face-the-darkness": {
+    "aliases": [
+      "Face the Darkness"
+    ]
+  },
+  "hex-fortune-s-fool": {
+    "aliases": [
+      "Fortune's Fool",
+      "Plaything"
+    ]
+  },
+  "hex-haunted-grounds": {
+    "aliases": [
+      "Haunted Grounds",
+      "Haunted"
+    ]
+  },
+  "hex-hive-mind": {
+    "aliases": [
+      "Hive Mind"
+    ]
+  },
+  "hex-huntress-lullaby": {
+    "aliases": [
+      "Huntress Lullaby",
+      "Lullaby"
+    ]
+  },
   "hex-no-one-escapes-death": {
+    "aliases": [
+      "No one Escapes Death"
+    ],
     "abbreviations": [
       "NOED"
+    ]
+  },
+  "hex-nothing-but-misery": {
+    "aliases": [
+      "Nothing but Misery"
+    ]
+  },
+  "hex-overture-of-doom": {
+    "aliases": [
+      "Overture of Doom"
+    ]
+  },
+  "hex-pentimento": {
+    "aliases": [
+      "Pentimento"
+    ]
+  },
+  "hex-retribution": {
+    "aliases": [
+      "Retribution"
+    ]
+  },
+  "hex-ruin": {
+    "aliases": [
+      "Ruin"
+    ]
+  },
+  "hex-scared-to-death": {
+    "aliases": [
+      "Scared To Death"
+    ]
+  },
+  "hex-the-third-seal": {
+    "aliases": [
+      "The Third Seal"
+    ]
+  },
+  "hex-thrill-of-the-hunt": {
+    "aliases": [
+      "Thrill of the Hunt"
+    ]
+  },
+  "hex-under-your-thumb": {
+    "aliases": [
+      "Under Your Thumb"
+    ]
+  },
+  "hex-undying": {
+    "aliases": [
+      "Undying"
+    ]
+  },
+  "hex-wretched-fate": {
+    "aliases": [
+      "Wretched Fate"
+    ]
+  },
+  "infectious-fright": {
+    "aliases": [
+      "Infectious"
     ]
   },
   "keep-them-waiting": {
@@ -24,9 +171,61 @@
       "KO"
     ]
   },
+  "lethal-pursuer": {
+    "aliases": [
+      "Lethal"
+    ]
+  },
+  "make-your-choice": {
+    "abbreviations": [
+      "MYC"
+    ]
+  },
+  "monitor-and-abuse": {
+    "aliases": [
+      "Monitor"
+    ]
+  },
+  "no-way-out": {
+    "abbreviations": [
+      "NWO"
+    ]
+  },
   "nowhere-to-hide": {
     "abbreviations": [
       "NWtH"
+    ]
+  },
+  "one-track-mind": {
+    "abbreviations": [
+      "FTTE"
+    ]
+  },
+  "pop-goes-the-weasel": {
+    "aliases": [
+      "Pop"
+    ]
+  },
+  "scourge-hook-floods-of-rage": {
+    "aliases": [
+      "Floods of Rage"
+    ]
+  },
+  "scourge-hook-jagged-compass": {
+    "aliases": [
+      "Jagged Compass"
+    ]
+  },
+  "scourge-hook-pain-resonance": {
+    "aliases": [
+      "Pain Resonance",
+      "Pain Res"
+    ]
+  },
+  "scourge-hook-weeping-wounds": {
+    "aliases": [
+      "Weeping Wounds",
+      "Gift of Pain"
     ]
   },
   "see-how-they-run": {
@@ -34,9 +233,19 @@
       "PWYF"
     ]
   },
+  "sloppy-butcher": {
+    "aliases": [
+      "Sloppy"
+    ]
+  },
   "surge": {
     "aliases": [
       "Jolt"
+    ]
+  },
+  "thanatophobia": {
+    "aliases": [
+      "Thana"
     ]
   }
 }
