@@ -99,7 +99,7 @@ Full cosmetic outfits (sets), one record per named set, in `outfits-killer.json`
   are omitted; consumers should fall back to the canonical English name. Piece and collection names
   are not translated by these files.
 
-## Renamed perks
+## Renamed perks and items
 When BHVR renames a perk, `name` holds the current name and `renamed_from` lists every former one, **oldest first**, as
 `{"slug", "name"}` pairs. The old image file is left untouched; `image_slug` points at it:
 ```json
@@ -118,7 +118,9 @@ When BHVR renames a perk, `name` holds the current name and `renamed_from` lists
   ([per-perk change logs](https://deadbydaylight.wiki.gg/wiki/Babysitter)).
 - `validate.py` errors if a former slug is another live record or is used by two records, if `image_slug` is not a former
   slug, or if two records claim one image.
-Currently supported for killer/survivor perks only.
+Items and item variants use the same `renamed_from` list (`firecracker` was `Chinese Firecracker`). They have no `image_slug`,
+and `validate.py` only uses their former names in the alias collision check.
+Other record types do not support `renamed_from`.
 
 ## Scripts
 - `scripts/validate.py` — slug format, referential integrity, image <-> record mapping, image dimensions (errors fail; known-gap missing images and images smaller than the per-category minimum warn). Run with `uv run python scripts/validate.py`.
