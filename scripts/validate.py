@@ -70,7 +70,7 @@ norm = lambda s: re.sub(r"[\s\-_'.&\"]+", "", s.lower())
 names = {n: {k: [v["name"], *(r["name"] for r in v.get("renamed_from", []) if isinstance(r, dict) and r.get("name"))]
              for k, v in d.items()} for n, d in ent.items()}
 names["powers"] = {k: [v["power"]] for k, v in ent["killers"].items() if isinstance(v.get("power"), str)}
-names["item-variants"] = {f"{t}/{s}": [v["name"]] for t, i in ent["items"].items() for s, v in i["variants"].items()}
+names["item-variants"] = {f"{t}/{s}": [v["name"], *(r["name"] for r in v.get("renamed_from", []))] for t, i in ent["items"].items() for s, v in i["variants"].items()}
 def load_aliases(f, n):
     """Return {slug: [alias, ...]} with the well-formed entries; report the others."""
     rel, out = os.path.relpath(f, ROOT), {}

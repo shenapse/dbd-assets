@@ -1,9 +1,11 @@
 {
   "firecracker": {
     "name": "Firecracker",
+    "renamed_from": [{"slug": "chinese-firecracker", "name": "Chinese Firecracker"}],
     "variants": {
       "firecracker": {
         "name": "Firecracker",
+        "renamed_from": [{"slug": "chinese-firecracker", "name": "Chinese Firecracker"}],
         "rarity": 5
       }
     }
